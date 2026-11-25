@@ -15,7 +15,6 @@
     ],
     "relacionadas": [
       "sistema electromagnético",
-      "absoluto",
       "stat-",
       "c.g.s."
     ],
@@ -63,9 +62,9 @@
       }
     ],
     "relacionadas": [
-      "lonxitudes de onda",
-      "índices de refracción ",
-      "liñas espectrais"
+      "lonxitude de onda",
+      "índice de refracción",
+      "liña espectral"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -112,7 +111,11 @@
         }
       }
     ],
-    "relacionadas": ["aberración cromática", "aberracións xeométricas", "sistemas ópticos"],
+    "relacionadas": [
+        "aberración cromática",
+        "aberracións xeométricas",
+        "sistema óptico"
+    ],
     "ten_ecuacions": false,
     "ten_figuras": true
   },
@@ -132,8 +135,8 @@
     ],
     "relacionadas": [
       "aberración",
-      "coordenadas ecuatoriais",
-      "aberración anual"
+      "coordenadas ecuatoriais absolutas",
+      "coordenadas ecuatoriais horarias"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -154,7 +157,7 @@
     ],
     "relacionadas": [
       "índice de refracción",
-      "lentes acromáticas",
+      "lente acromática",
       "aberración"
     ],
     "ten_ecuacions": false,
@@ -175,16 +178,14 @@
       }
     ],
     "relacionadas": [
-      "aberración esférica transversal en espellos",
       "curvatura",
       "astigmatismo",
       "espello",
       "coma",
       "punto imaxe",
-      "aberración esférica",
       "distorsión",
       "lente",
-      "sistemas ópticos",
+      "sistema óptico",
       "estigmatismo"
     ],
     "ten_ecuacions": false,
@@ -244,7 +245,6 @@
       }
     ],
     "relacionadas": [
-      "extinción",
       "fotocolorimetría",
       "molaridade",
       "Beer, lei de",
@@ -273,7 +273,7 @@
         "lingua": {
           "gl": {
             "termo": "absorción",
-            "definicion": "Termo que recolle diversos procesos físico-químicos nos que unha substancia retén a outra, como a retención dun gas por un líquido ou a dun fluído por un sólido. Afecta a todo o volume do corpo, a diferencia da adsorción que é superficial. absorción atómica ",
+            "definicion": "Termo que recolle diversos procesos físico-químicos nos que unha substancia retén a outra, como a retención dun gas por un líquido ou a dun fluído por un sólido. Afecta a todo o volume do corpo, a diferencia da adsorción que é superficial.",
             "sinonimos": [],
             "simbolo": ""
           }
@@ -281,14 +281,11 @@
       }
     ],
     "relacionadas": [
-      "análise",
       "Lambert, lei de",
       "amortecemento",
-      "lonxitudes de onda",
-      "intensidade",
-      "análise espectral",
+      "lonxitude de onda",
+      "intensidade de corrente",
       "adsorción",
-      "absorción",
       "amortecemento"
     ],
     "ten_ecuacions": false,
@@ -313,7 +310,7 @@
         "absorbancia",
         "absorción",
         "análise espectral",
-        "lonxitudes de onda"
+        "lonxitude de onda"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -334,7 +331,6 @@
     ],
     "relacionadas": [
       "corpo negro",
-      "factor de absorción",
       "absorbancia",
       "transmitancia",
       "Lambert, lei de"
@@ -385,7 +381,7 @@
       }
     ],
     "relacionadas": [
-      "isótopo"
+      "isótopos"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -424,10 +420,9 @@
       "enerxía potencial",
       "mecánica analítica",
       "enerxía cinética",
-      "reacción",
       "SI",
       "Newton, leis de",
-      "Maupertius, principio de",
+      "Maupertuis, principio de",
       "Hamilton, principio de",
       "principio de mínima acción"
     ],
@@ -456,15 +451,15 @@
       "acelerómetro",
       "acelerógrafo",
       "sistema de referencia",
-      "sistemas de referencia non inerciais",
-      "aceleración de arrastre",
-      "Galileo, relatividade de",
+      "sistema de referencia non inercial",
+      "arrastre",
+      "Galileo, principio de relatividade de",
       "Coriolis, aceleración de",
-      "compoñentes intrínsecos",
+      "compoñentes intrínsecas da aceleración",
       "aceleración normal",
       "aceleración tanxencial",
       "aceleración angular",
-      "movemento circular"
+      "movemento circular uniforme"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -578,8 +573,7 @@
       "empuxe",
       "gravidade",
       "aceleración",
-      "interacción gravitatoria",
-      "forzas de rozamento",
+      "forza de rozamento",
       "caída libre dos corpos",
       "gravidade terrestre"
     ],
@@ -621,8 +615,8 @@
     "relacionadas": [
       "radio de curvatura",
       "aceleración centrípeta",
-      "vector unitario normal",
-      "compoñente intrínseco"
+      "vector unitario",
+      "compoñentes intrínsecas da aceleración"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -660,8 +654,8 @@
       }
     ],
     "relacionadas": [
-      "vector unitario tanxente",
-      "compoñente intrínseco"
+      "vector unitario",
+      "compoñentes intrínsecas da aceleración"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -686,10 +680,9 @@
       "betatrón",
       "aceleradores lineais",
       "sincrotrón",
-      "cámaras de burbullas",
-      "cámaras de néboa",
-      "enerxía cinética",
-      "electrostáticos"
+      "cámara de burbullas",
+      "cámara de néboa",
+      "enerxía cinética"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -709,7 +702,7 @@
       }
     ],
     "relacionadas": [
-      "acelerador de partículas"
+      "aceleradores de partículas"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -765,7 +758,6 @@
       }
     ],
     "relacionadas": [
-      "semiconductor extrínseco",
       "semiconductor"
     ],
     "ten_ecuacions": false,
@@ -858,9 +850,9 @@
       "acoplamento",
       "electróns opticamente activos",
       "Coulomb, interacción residual de",
-      "momento angulare",
+      "momento angular",
       "interacción spin-órbita",
-      "Russell-Saunders, acomplamento de",
+      "Russell-Saunders, acoplamento de",
       "acoplamento spin-órbita",
       "física cuántica"
     ],
@@ -911,7 +903,7 @@
       "acoplamento",
       "número atómico",
       "fermión",
-      "interaccións spin-órbita",
+      "interacción spin-órbita",
       "Coulomb, interacción residual de"
     ],
     "ten_ecuacions": false,
@@ -932,7 +924,7 @@
       }
     ],
     "relacionadas": [
-      "Russell-Saunder, acoplamento de"
+      "Russell-Saunders, acoplamento de"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -952,8 +944,7 @@
       }
     ],
     "relacionadas": [
-      "disonantes",
-      "intervalos"
+      "intervalo"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -996,7 +987,7 @@
     ],
     "relacionadas": [
         "daltonismo",
-        "visión das cores"
+        "visión fotópica"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -1016,13 +1007,12 @@
       }
     ],
     "relacionadas": [
-      "transición interna",
-      "series radioactivas",
+      "transición electrónica",
+      "serie radioactiva",
       "laurencio",
       "actinio",
       "torio",
-      "orbitais",
-      "transición",
+      "orbital",
       "táboa periódica"
     ],
     "ten_ecuacions": false,
@@ -1043,7 +1033,7 @@
       }
     ],
     "relacionadas": [
-      "partículas alfa",
+      "partícula alfa",
       "vida media",
       "número atómico",
       "isótopos",
@@ -1066,7 +1056,7 @@
         }
       }
     ],
-    "relacionadas": ["radón"],
+    "relacionadas": ["radon"],
     "ten_ecuacions": false,
     "ten_figuras": false
   },
@@ -1147,7 +1137,7 @@
         }
       }
     ],
-    "relacionadas": ["ciclo de actividade solar"],
+    "relacionadas": ["ciclo da actividade solar"],
     "ten_ecuacions": false,
     "ten_figuras": false
   },
@@ -1189,12 +1179,7 @@
       }
     ],
     "relacionadas": [
-      "acústica-física",
-      "acústica musical",
-      "electroacústica",
-      "acústica arquitectónica",
-      "acústica fisiolóxica",
-      "ondas"
+      "onda"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -1214,10 +1199,8 @@
       }
     ],
     "relacionadas": [
-      "radio ecuatorial",
       "xeodesia",
-      "elipsoide de referencia",
-      "radio polar"
+      "elipsoide de referencia"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -1237,8 +1220,7 @@
       }
     ],
     "relacionadas": [
-      "onvertedor analóxico dixital",
-      "Convertedor"
+      "convertedor analóxico dixital"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -1276,7 +1258,7 @@
       }
     ],
     "relacionadas": [
-      "razón de capacidade calorífica",
+      "razón de capacidade calorífica gamma",
       "Laplace, ecuación de",
       "proceso adiabático"
     ],
@@ -1322,9 +1304,8 @@
       }
     ],
     "relacionadas": [
-      "túneles",
       "Reynolds, número de",
-      "túneles de vento"
+      "túnel de vento"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -1344,7 +1325,7 @@
       }
     ],
     "relacionadas": [
-      "tubos sonoros"
+      "tubo sonoro"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -1513,9 +1494,9 @@
       }
     ],
     "relacionadas": [
-      "focos",
+      "foco",
       "sistema óptico",
-      "lentes"
+      "lente"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -1578,8 +1559,7 @@
     "relacionadas": [
       "condicións normais",
       "atmosfera terrestre",
-      "atmosfera",
-      "condicións"
+      "atmosfera"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -1691,7 +1671,7 @@
       }
     ],
     "relacionadas": [
-      "Círculos horizontais"
+      "círculo horizontal"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -1752,7 +1732,7 @@
       }
     ],
     "relacionadas": [
-      "píxeles"
+      "píxel"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -1792,18 +1772,17 @@
       }
     ],
     "relacionadas": [
-      "campo",
       "corrente alterna",
       "corrente monofásica",
       "inducido",
-      "campo magnético ",
+      "campo magnético",
       "inducción electromagnética",
       "rotor",
       "corrente bifásica",
       "corrente polifásica",
       "inducción",
       "imán",
-      "estator",
+      "estátor",
       "bobina",
       "inductor",
       "corrente trifásica",
@@ -1991,8 +1970,8 @@
     ],
     "relacionadas": [
       "Bernouilli, ecuación de",
-      "fluxos turbulentos",
-      "fluxos laminares"
+      "fluxo turbulento",
+      "fluxo laminar"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -2115,7 +2094,7 @@
       }
     ],
     "relacionadas": [
-      "Altura piezométrica"
+      "altura piezométrica"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -2135,7 +2114,7 @@
       }
     ],
     "relacionadas": [
-      "isótopo",
+      "isótopos",
       "número atómico",
       "elemento químico"
     ],
@@ -2210,8 +2189,7 @@
     "relacionadas": [
       "forza de rozamento",
       "atenuación",
-      "intensidade",
-      "oscilacións",
+      "oscilación",
       "amplitude",
       "amortecemento crítico",
       "coeficiente de amortecemento",
@@ -2259,7 +2237,7 @@
     "relacionadas": [
       "constante de amortecemento",
       "amortecemento",
-      "forzas de rozamento"
+      "forza de rozamento"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -2280,7 +2258,6 @@
     ],
     "relacionadas": [
       "intensidade de corrente",
-      "intensidade",
       "SI"
     ],
     "ten_ecuacions": true,
@@ -2326,7 +2303,7 @@
       "circulación dun vector",
       "Maxwell, ecuacións de",
       "inducción magnética",
-      "Ampere, lei de",
+      "Ampère, lei de",
       "corrente",
       "fluxo eléctrico"
     ],
@@ -2408,9 +2385,9 @@
       }
     ],
     "relacionadas": [
-      "válvulas",
-      "circuítos integrados",
-      "transistores",
+      "válvula",
+      "circuíto integrado",
+      "transistor",
       "ganancia"
     ],
     "ten_ecuacions": false,
@@ -2473,11 +2450,9 @@
     ],
     "relacionadas": [
       "mediodía local",
-      "hora local media",
       "reloxo analemático",
-      "hora local real",
       "ecuación do tempo",
-      "reloxo de sol",
+      "reloxo de Sol",
       "compensación horaria"
     ],
     "ten_ecuacions": false,
@@ -2532,7 +2507,7 @@
         "lingua": {
           "gl": {
             "termo": "análise matemática",
-            "definicion": "Estudio das funcións matemáticas empregando o cálculo infinitesimal e do que proveñen diferentes ramas da matemática como as ecuacións diferenciais e integrais, ou o cálculo de variacións. Pódese clasificar segundo diferentes criterios, resultando a análise vectorial, que trata con vectores, de gran importancia na física, e unha sección da mesma, a análise tensorial, que opera con tensores, de gran utilidade na teoría da relatividade.",
+            "definicion": "Estudio das funcións matemáticas empregando o cálculo infinitesimal e do que proveñen diferentes ramas da matemática como as ecuacións diferenciais e integrais, ou o cálculo de variacións. Pódese clasificar segundo diferentes criterios, resultando a análise vectorial, que trata con vectores, de gran importancia na física, e unha sección da mesma, a análise tensorial, que opera con tensores, de gran utilidade na teoría da relatividade xeral.",
             "sinonimos": [],
             "simbolo": ""
           }
@@ -2540,11 +2515,10 @@
       }
     ],
     "relacionadas": [
-      "cálculo infinitesimal",
-      "teoría da relatividade",
-      "tensores",
-      "análise tensorial",
-      "análise vectorial,"
+      "cálculo diferencial",
+      "relatividade xeral",
+      "tensor",
+      "cálculo tensorial"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -2608,7 +2582,6 @@
       "fermión",
       "estrela de neutróns",
       "dexenerado",
-      "vellez",
       "Pauli, principio de exclusión de",
       "estrela",
       "gravitación",
@@ -2634,10 +2607,9 @@
       }
     ],
     "relacionadas": [
-      "estrelas",
-      "dexeneración",
+      "estrela",
+      "dexenerado",
       "Secuencia Principal",
-      "hidróxeno metálico",
       "hidróxeno",
       "xupíteres"
     ],
@@ -2680,7 +2652,7 @@
     ],
     "relacionadas": [
       "feixe de luz",
-      "frecuencias",
+      "frecuencia",
       "ancho natural"
     ],
     "ten_ecuacions": false,
@@ -2743,7 +2715,6 @@
       }
     ],
     "relacionadas": [
-      "curva de saturación",
       "presión de vapor"
     ],
     "ten_ecuacions": false,
@@ -2764,7 +2735,6 @@
       }
     ],
     "relacionadas": [
-      "cámara anecoide",
       "reverberación"
     ],
     "ten_ecuacions": false,
@@ -2806,11 +2776,9 @@
     ],
     "relacionadas": [
       "Kepler, leis de",
-      "satélites",
-      "Encke",
+      "satélite",
       "oposición",
-      "Cassini",
-      "satélites pastores",
+      "satélite pastor",
       "Sistema Solar",
       "Saturno",
       "Urano"
@@ -2909,7 +2877,7 @@
     ],
     "relacionadas": [
       "tensión superficial",
-      "forzas de adhesión,",
+      "forzas de adhesión",
       "menisco",
       "capilaridade",
       "forzas de cohesión"
@@ -2932,7 +2900,7 @@
       }
     ],
     "relacionadas": [
-      "Ángulo de contacto"
+      "ángulo de contacto"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -2955,7 +2923,7 @@
       "ángulo de incidencia",
       "índice de refracción",
       "prisma óptico",
-      "ángulo de refrinxencia",
+      "ángulo de refrinxencia dun prisma",
       "refracción"
     ],
     "ten_ecuacions": false,
@@ -2995,8 +2963,7 @@
     ],
     "relacionadas": [
       "raio incidente",
-      "reflexión",
-      "refracción dunha onda"
+      "reflexión"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -3139,7 +3106,7 @@
       }
     ],
     "relacionadas": [
-      "coeficiente de rozamento estático",
+      "coeficiente de rozamento estático por esvaramento",
       "ángulo límite de equilibrio"
     ],
     "ten_ecuacions": true,
@@ -3446,7 +3413,7 @@
       }
     ],
     "relacionadas": [
-      "Ano eclíptico"
+      "ano eclíptico"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -3546,7 +3513,7 @@
     ],
     "relacionadas": [
       "círculo horario",
-      "días solares medios",
+      "día solar medio",
       "tempo sidéreo"
     ],
     "ten_ecuacions": false,
@@ -3568,7 +3535,7 @@
     ],
     "relacionadas": [
       "punto vernal",
-      "días solares medios"
+      "día solar medio"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -3619,15 +3586,13 @@
       }
     ],
     "relacionadas": [
-      "célula electroquímica",
       "pila galvánica",
       "tubo de baleiro",
       "electrodo",
-      "cela electrolítica",
+      "célula electrolítica",
       "cátodo",
       "tubo de baleiro",
-      "válvula",
-      "cela electrolítica"
+      "válvula"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -3710,7 +3675,7 @@
     ],
     "relacionadas": [
       "perihelio",
-      "órbita elíptica",
+      "órbita",
       "elementos dunha órbita"
     ],
     "ten_ecuacions": true,
@@ -3731,7 +3696,7 @@
       }
     ],
     "relacionadas": [
-      "fórmula internacional da gravidade ",
+      "Fórmula Internacional da Gravidade",
       "aceleración da gravidade",
       "gravimetría",
       "Bouguer, anomalías de"
@@ -3773,8 +3738,7 @@
     ],
     "relacionadas": [
       "eixe principal",
-      "radioastronomía",
-      "detector"
+      "radioastronomía"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -3818,7 +3782,7 @@
       }
     ],
     "relacionadas": [
-      "Galileo, anteollo de"
+      "anteollo holandés"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -3856,11 +3820,11 @@
       }
     ],
     "relacionadas": [
-      "distancias focais",
+      "distancia focal",
       "telescopio refractor",
       "converxencia",
       "aumento visual",
-      "lentes"
+      "lente"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -3994,7 +3958,7 @@
       }
     ],
     "relacionadas": [
-      "isótopo",
+      "isótopos",
       "número atómico",
       "elemento químico"
     ],
@@ -4126,7 +4090,7 @@
       }
     ],
     "relacionadas": [
-      "Raman, espectroscopía de"
+      "Raman, espectroscopía"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -4189,7 +4153,6 @@
     ],
     "relacionadas": [
       "ascensión recta",
-      "antiápex",
       "bóveda celeste"
     ],
     "ten_ecuacions": false,
@@ -4279,7 +4242,7 @@
       }
     ],
     "relacionadas": [
-      "estrelas binarias",
+      "estrelas dobres",
       "periastro",
       "ápside",
       "elementos dunha órbita"
@@ -4316,7 +4279,7 @@
         "lingua": {
           "gl": {
             "termo": "apoxeo",
-            "definicion": "Posición que ocupa a Lúa, ou un satélite artificial que vira arredor da Terra, cando a súa distancia á Terra é máxima para unha órbita dada. O maior apoxeo da Lúa, no século XX deuse o 2 de marzo do 1984 é foi de 406712 km. Ao outro extremo do semieixe maior da elipse atópase o períxeo.",
+            "definicion": "Posición que ocupa a Lúa, ou un satélite artificial que vira arredor da Terra, cando a súa distancia á Terra é máxima para unha órbita dada. O maior apoxeo da Lúa, no século XX deuse o 2 de marzo do 1984 é foi de 406712 km. Ao outro extremo do semieixe maior da elipse atópase o perixeo.",
             "sinonimos": [],
             "simbolo": ""
           }
@@ -4324,7 +4287,7 @@
       }
     ],
     "relacionadas": [
-      "períxeo",
+      "perixeo",
       "apoápside",
       "Terra",
       "elementos dunha órbita"
@@ -4449,7 +4412,7 @@
     "relacionadas": [
       "prisma óptico",
       "arco da vella",
-      "espectro visíbel",
+      "espectro electromagnético",
       "reflexión total",
       "refracción"
     ],
@@ -4519,7 +4482,7 @@
     "relacionadas": [
       "número atómico",
       "elemento químico",
-      "isótopo"
+      "isótopos"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -4649,8 +4612,7 @@
       }
     ],
     "relacionadas": [
-      "arquitectura aberta",
-      "arquitectura cliente-servidor"
+      "arquitectura aberta"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -4839,7 +4801,7 @@
       "semiconductor",
       "número atómico",
       "elemento químico",
-      "isótopo"
+      "isótopos"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -4859,13 +4821,13 @@
       }
     ],
     "relacionadas": [
-      "cumulonimbo",
+      "cúmulo",
       "nube",
       "Arquímedes, principio de",
       "cúmulo",
       "expansión adiabática",
       "Föhn, efecto",
-      "teoría cinético molecular"
+      "teoría cinética"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -4887,12 +4849,11 @@
     "relacionadas": [
       "círculo horario",
       "declinación",
-      "punto Aries",
       "círculo",
       "punto vernal",
       "coordenadas",
       "ecuador celeste",
-      "coordenadas ecuatoriais"
+      "coordenadas ecuatoriais absolutas"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -4951,8 +4912,8 @@
     ],
     "relacionadas": [
       "tensión",
-      "condensadores",
-      "resistencias"
+      "condensador",
+      "resistencia"
     ],
     "ten_ecuacions": false,
     "ten_figuras": true
@@ -4973,8 +4934,8 @@
     ],
     "relacionadas": [
       "tensión",
-      "condensadores",
-      "resistencias"
+      "condensador",
+      "resistencia"
     ],
     "ten_ecuacions": false,
     "ten_figuras": true
@@ -4994,7 +4955,8 @@
       }
     ],
     "relacionadas": [
-      "conxunción",
+      "conxunción inferior",
+      "conxunción superior",
       "oposición",
       "elongación",
       "cuadratura"
@@ -5019,7 +4981,7 @@
     "relacionadas": [
       "número atómico",
       "vida media",
-      "isótopo",
+      "isótopos",
       "elemento químico"
     ],
     "ten_ecuacions": true,
@@ -5065,7 +5027,7 @@
       "albedo",
       "Xuno",
       "Ceres",
-      "troiano",
+      "troianos",
       "Vesta"
     ],
     "ten_ecuacions": false,
@@ -5086,9 +5048,9 @@
       }
     ],
     "relacionadas": [
-      "Aberración",
+      "aberración",
       "Sturm, focais de",
-      "aberración xeométrica"
+      "aberracións xeométricas"
     ],
     "ten_ecuacions": false,
     "ten_figuras": true
@@ -5169,8 +5131,7 @@
     ],
     "relacionadas": [
       "limbo",
-      "bóveda celeste",
-      "navegación"
+      "bóveda celeste"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -5230,7 +5191,7 @@
       "cosmoloxía",
       "astrometría",
       "astronáutica",
-      "ondas electromagnéticas"
+      "onda electromagnética"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -5272,9 +5233,8 @@
     "relacionadas": [
       "enerxía",
       "amortecemento",
-      "intensidade",
       "foco",
-      "intensidade da onda"
+      "intensidade dunha onda"
     ],
     "ten_ecuacions": false,
     "ten_figuras": true
@@ -5484,7 +5444,7 @@
       "número atómico",
       "neutrón",
       "protón",
-      "isótopo",
+      "isótopos",
       "modelo atómico"
     ],
     "ten_ecuacions": false,
@@ -5505,9 +5465,9 @@
       }
     ],
     "relacionadas": [
-      "atractore estraño",
+      "atractor estraño",
       "sistema caótico",
-      "espazo da fases",
+      "espazo das fases",
       "fractal"
     ],
     "ten_ecuacions": false,
@@ -5530,7 +5490,7 @@
     "relacionadas": [
       "atractor",
       "sistema caótico",
-      "espazo de fases",
+      "espazo das fases",
       "fractal"
     ],
     "ten_ecuacions": false,
@@ -5607,11 +5567,9 @@
       }
     ],
     "relacionadas": [
-      "escala de temperatura",
+      "escala termométrica",
       "ciclo",
-      "océano",
-      "hidrosfera",
-      "corrente mariña"
+      "hidrosfera"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -5633,8 +5591,8 @@
     "relacionadas": [
       "moderador",
       "deuterio",
-      "isótopo",
-      "reactore nuclear",
+      "isótopos",
+      "reactor nuclear",
       "reacción nuclear",
       "electrólise"
     ],
@@ -5660,7 +5618,7 @@
       "eixe principal",
       "sistema óptico",
       "punto imaxe",
-      "obxecto",
+      "obxectivo",
       "lente"
     ],
     "ten_ecuacions": true,
@@ -5681,7 +5639,8 @@
       }
     ],
     "relacionadas": [
-      "imaxe",
+      "imaxe real",
+      "imaxe virtual",
       "sistema óptico",
       "eixe óptico"
     ],
@@ -5718,7 +5677,7 @@
         "lingua": {
           "gl": {
             "termo": "aumento ebulioscópico",
-            "definicion": "Propiedade coligativa dunha disolución que dá conta do aumento no punto de ebulición que experimenta un disolvente puro, $Delta T_E$, ao introducir nel un soluto e formar unha disolución de molalidade $m$. Calcúlase mediante a ecuación $Delta T_E = K_E m$, onde KE é a chamada constante ebulioscópica, propia de cada disolvente.",
+            "definicion": "Propiedade coligativa dunha disolución que dá conta do aumento no punto de ebulición que experimenta un disolvente puro, $Delta T_E$, ao introducir nel un soluto e formar unha disolución de molalidade $m$. Calcúlase mediante a ecuación $Delta T_E = K_E m$, onde $K_E$ é a chamada constante ebulioscópica, propia de cada disolvente.",
             "sinonimos": [],
             "simbolo": ""
           }
@@ -5726,7 +5685,6 @@
       }
     ],
     "relacionadas": [
-      "constante ebulioscópica",
       "molalidade",
       "propiedade coligativa",
       "disolución"
@@ -5751,7 +5709,7 @@
     "relacionadas": [
       "lente",
       "aumento angular",
-      "dioptro"
+      "dioptrio"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -5773,8 +5731,7 @@
     "relacionadas": [
       "Kepler, telescopio de",
       "anteollo terrestre",
-      "converxencia",
-      "instrumento óptico"
+      "converxencia"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -5906,12 +5863,11 @@
     "relacionadas": [
       "Henry-Faraday, lei de",
       "Lenz, lei de",
-      "coeficiente",
       "corrente inducida",
       "forza electromotriz",
       "fluxo magnético",
       "coeficiente de autoinducción",
-      "intensidade da corrente"
+      "intensidade de corrente"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -5971,7 +5927,6 @@
       }
     ],
     "relacionadas": [
-      "campo",
       "campo eléctrico"
     ],
     "ten_ecuacions": false,
@@ -6150,7 +6105,6 @@
     "relacionadas": [
       "torr",
       "presión",
-      "física clásica",
       "bomba de baleiro",
       "baleiro cuántico"
     ],
@@ -6404,7 +6358,7 @@
     "relacionadas": [
       "número atómico",
       "elemento químico",
-      "isótopo"
+      "isótopos"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -6777,7 +6731,8 @@
       }
     ],
     "relacionadas": [
-      "Linguaxe de programación"
+      "programa",
+      "código"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -6853,7 +6808,7 @@
       }
     ],
     "relacionadas": [
-      "acumuladores"
+      "acumulador"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -6873,7 +6828,7 @@
       }
     ],
     "relacionadas": [
-      "Pulsacións"
+      "pulsación"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -6930,7 +6885,7 @@
         }
       }
     ],
-    "relacionadas": ["uranometría"],
+    "relacionadas": ["Uranometría"],
     "ten_ecuacions": false,
     "ten_figuras": false
   },
@@ -7005,7 +6960,7 @@
       }
     ],
     "relacionadas": [
-      "radionúclido",
+      "radionucleido",
       "actividade",
       "desintegración radioactiva",
       "curie"
@@ -7031,7 +6986,7 @@
       "molaridade",
       "Lambert, lei de",
       "absorbancia",
-      "absorbción",
+      "absorción",
       "fotocolorimetría",
       "coeficiente de extinción molar",
       "iluminación enerxética",
@@ -7113,8 +7068,7 @@
       "teorías realistas locais",
       "EPR, argumento",
       "mecánica cuántica",
-      "teorema de Bell",
-      "variábeis ocultas",
+      "variables ocultas",
       "realismo",
       "separabilidade",
       "determinismo",
@@ -7197,7 +7151,7 @@
       }
     ],
     "relacionadas": [
-      "isótopo",
+      "isótopos",
       "número atómico",
       "elemento químico"
     ],
@@ -7221,7 +7175,7 @@
     "relacionadas": [
       "número atómico",
       "vida media",
-      "isótopo",
+      "isótopos",
       "elemento químico"
     ],
     "ten_ecuacions": true,
@@ -7306,10 +7260,8 @@
     ],
     "relacionadas": [
       "harmónicos",
-      "octava",
       "tubo sonoro",
       "son fundamental",
-      "tubo",
       "acústica",
       "Kundt, tubo de"
     ],
@@ -7355,12 +7307,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "betatron",
+    "termo": "betatrón",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "betatron",
+            "termo": "betatrón",
             "definicion": "Acelerador de electróns, partículas constituindes dos raios beta, de aí o nome. Os electróns son inxectados no interior dunha canle baleira colocada no entreferro dun electroimán. O campo magnético creado polo electroimán, segundo determinadas condicións, mantén aos electróns nunha traxectoria circular de radio calculable e crea, por inducción electromagnética, un campo eléctrico tanxente á traxectoria desas partículas e, polo tanto, capaz de acelerar aos electróns.",
             "sinonimos": [],
             "simbolo": ""
@@ -7466,7 +7418,7 @@
         }
       }
     ],
-    "relacionadas": ["sistemas múltiples"],
+    "relacionadas": ["sistema múltiple"],
     "ten_ecuacions": false,
     "ten_figuras": false
   },
@@ -7484,7 +7436,7 @@
         }
       }
     ],
-    "relacionadas": ["sistemas múltiples"],
+    "relacionadas": ["sistema múltiple"],
     "ten_ecuacions": false,
     "ten_figuras": false
   },
@@ -7502,7 +7454,7 @@
         }
       }
     ],
-    "relacionadas": ["sistemas múltiples"],
+    "relacionadas": ["sistema múltiple"],
     "ten_ecuacions": false,
     "ten_figuras": false
   },
@@ -7522,7 +7474,7 @@
     ],
     "relacionadas": [
       "esfera celeste",
-      "sistemas múltiples"
+      "sistema múltiple"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -7560,10 +7512,10 @@
       }
     ],
     "relacionadas": [
-      "esforzo cortante",
+      "forza de esvaramento",
       "viscosidade",
       "fluído non newtoniano",
-      "fluídos"
+      "fluído"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -7685,8 +7637,8 @@
       }
     ],
     "relacionadas": [
-      "memoria ROM",
-      "memoria flash,"
+      "ROM",
+      "memoria flash"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -7789,10 +7741,9 @@
       }
     ],
     "relacionadas": [
-      "sistema regular",
       "anisótropo",
       "refracción",
-      "indice de refracción",
+      "índice de refracción",
       "polarización",
       "Islandia, espato de",
       "eixe óptico"
@@ -7833,7 +7784,7 @@
       }
     ],
     "relacionadas": [
-      "isótopo",
+      "isótopos",
       "número atómico",
       "diamagnético",
       "elemento químico"
@@ -7984,7 +7935,7 @@
     ],
     "relacionadas": [
       "campo magnético",
-      "momento magnético de spin",
+      "momento magnético de spin dunha partícula",
       "Planck, constante de",
       "momento magnético"
     ],
@@ -8007,7 +7958,7 @@
     ],
     "relacionadas": [
       "Planck, constante de",
-      "liñas espectrais",
+      "liña espectral",
       "número cuántico principal",
       "Rutherford, modelo atómico de",
       "estado excitado",
@@ -8015,7 +7966,7 @@
       "mecánica cuántica",
       "Rydberg, constante de",
       "estado fundamental",
-      "modelos atómicos",
+      "modelo atómico",
       "espectro",
       "física cuántica"
     ],
@@ -8039,7 +7990,7 @@
     "relacionadas": [
       "número atómico",
       "vida media",
-      "isótopo",
+      "isótopos",
       "elemento químico"
     ],
     "ten_ecuacions": true,
@@ -8150,7 +8101,7 @@
       }
     ],
     "relacionadas": [
-      "TNT",
+      "ton",
       "núcleo atómico",
       "fisión nuclear",
       "masa crítica",
@@ -8199,7 +8150,7 @@
       }
     ],
     "relacionadas": [
-      "turbinas",
+      "turbina",
       "bomba hidráulica"
     ],
     "ten_ecuacions": false,
@@ -8301,7 +8252,6 @@
     "relacionadas": [
       "tritio",
       "deuterio",
-      "probas nucleares",
       "bomba atómica",
       "fusión nuclear",
       "bomba termonuclear",
@@ -8393,7 +8343,6 @@
     ],
     "relacionadas": [
       "baleiro",
-      "bomba",
       "bomba rotatoria",
       "bomba de difusión"
     ],
@@ -8577,7 +8526,7 @@
     "relacionadas": [
       "número atómico",
       "elemento químico",
-      "isótopo"
+      "isótopos"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -8599,7 +8548,7 @@
     "relacionadas": [
       "fronte fría",
       "fronte ocluída",
-      "fronte cálida ",
+      "fronte cálida",
       "ciclón tropical",
       "vento xeostrófico"
     ],
@@ -8621,7 +8570,7 @@
       }
     ],
     "relacionadas": [
-      "Boltzmann, estatística de",
+      "Boltzmann, distribución de",
       "bosón",
       "estatística cuántica"
     ],
@@ -8682,7 +8631,7 @@
         "lingua": {
           "gl": {
             "termo": "bosón",
-            "definicion": "Termo referido ás partículas subatómicas ou a estados ligados de partículas elementais (como p.e. certos núcleos atómicos ou átomos) que seguen a estatística de Bose-Einstein, polo que presentan un spín que é un número enteiro de veces a constante de Planck,. Non cumpren o principio de exclusión de Pauli e veñen descritas, na mecánica cuántica por funcións propias simétricas. Todas as partículas mensaxeiras ou transmisoras das interaccións fundamentais, como fotóns, gluóns, bosóns W e Z, e gravitóns, son bosóns.",
+            "definicion": "Termo referido ás partículas subatómicas ou a estados ligados de partículas elementais (como p.e. certos núcleos atómicos ou átomos) que seguen a estatística de Bose-Einstein, polo que presentan un spin que é un número enteiro de veces a constante de Planck,. Non cumpren o principio de exclusión de Pauli e veñen descritas, na mecánica cuántica por funcións propias simétricas. Todas as partículas mensaxeiras ou transmisoras das interaccións fundamentais, como fotóns, gluóns, bosóns W e Z, e gravitóns, son bosóns.",
             "sinonimos": [],
             "simbolo": ""
           }
@@ -8695,7 +8644,7 @@
       "Pauli, principio de exclusión de",
       "bosón W",
       "bosón Z",
-      "spín",
+      "spin",
       "fotón",
       "función propia",
       "gluón",
@@ -8703,7 +8652,7 @@
       "interaccións fundamentais",
       "mecánica cuántica",
       "núcleo atómico",
-      "partículas mensaxeiras",
+      "partícula mensaxeira",
       "átomo",
       "teoría cuántica de campos",
       "estatística cuántica"
@@ -8951,7 +8900,7 @@
     "relacionadas": [
       "espectro",
       "serie espectral",
-      "liñas espectrais",
+      "liña espectral",
       "infravermello",
       "Bohr, modelo atómico de",
       "Balmer, serie de"
@@ -8976,9 +8925,9 @@
     "relacionadas": [
       "ángulo de incidencia",
       "interferencia",
-      "intensidade das ondas",
+      "intensidade dunha onda",
       "raios X",
-      "dispersión das ondas",
+      "dispersión",
       "cristal"
     ],
     "ten_ecuacions": true,
@@ -9180,7 +9129,7 @@
     "relacionadas": [
       "fluxo luminoso",
       "ángulo sólido",
-      "magnitude aparente dun astro",
+      "magnitude aparente",
       "luminancia",
       "luminosidade"
     ],
@@ -9282,7 +9231,7 @@
     "relacionadas": [
       "número atómico",
       "elemento químico",
-      "isótopo"
+      "isótopos"
     ],
     "ten_ecuacions": true,
     "ten_figuras": false
@@ -9338,13 +9287,13 @@
       }
     ],
     "relacionadas": [
-      "Schwarzschild, buracos negros de",
+      "Schwarzschild, buraco negro de",
       "Secuencia Principal",
       "relatividade xeral",
       "OEM",
       "velocidade de escape",
       "Schwarzschild, radio de",
-      "Chandrasekhar, límite de",
+      "Chandrasekhar, masa de",
       "Big Bang",
       "estrela",
       "gravitación",
@@ -16136,12 +16085,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "colector 1",
+    "termo": "colector",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "colector 1",
+            "termo": "colector",
             "definicion": ". Nun alternador, peza de forma cilíndrica que comunica as bobinas do inducido co circuíto exterior.",
             "sinonimos": [],
             "simbolo": ""
@@ -16151,7 +16100,7 @@
       {
         "lingua": {
           "gl": {
-            "termo": "colector 1",
+            "termo": "colector",
             "definicion": "Unha das seccións exteriores dun transistor.",
             "sinonimos": [],
             "simbolo": ""
@@ -16161,7 +16110,7 @@
       {
         "lingua": {
           "gl": {
-            "termo": "colector 1",
+            "termo": "colector",
             "definicion": "Elemento empregado para recoller radiación solar, absorbendo calor que transfire, posteriormente, a un fluído portador. V. enerxía solar.",
             "sinonimos": [],
             "simbolo": ""
@@ -16689,36 +16638,6 @@
     "relacionadas": [
       "Sublimación",
       "Sublimación regresiva"
-    ],
-    "ten_ecuacions": false,
-    "ten_figuras": false
-  },
-  {
-    "termo": "condensador",
-    "acepcions": [
-      {
-        "lingua": {
-          "gl": {
-            "termo": "condensador",
-            "definicion": "Dispositivo formado por conductores separados por un dieléctrico. Caracterízase pola súa capacidade e a máxima tensión a que se pode conectar e que vén dada pola tensión de rotura do dieléctrico que se use na súa construcción. Existen diferentes tipos de condensadores: os de mica inicialmente intercalaban láminas de mica (dieléctrico) entre láminas de aluminio (conductor), aínda que este último foi substituído posteriormente por un metalizado superficial da mica con prata; o seu gran inconveniente é o seu alto precio e escasa flexibilidade de deseño; os de papel impregnado obtéñense ao enrolar dúas finas láminas de aluminio, separadas por outras dúas de papel impregnado con cera ou aceite (dieléctrico); os de plástico empregan como dieléctrico poliéster ou estiroflex, e os cerámicos empregan compostos cerámicos de gran permitividade eléctrica. Os condensadores electrolíticos caracterízanse por permitir acadar grandes capacidades.",
-            "sinonimos": [],
-            "simbolo": ""
-          }
-        }
-      }
-    ],
-    "relacionadas": [
-      "plástico",
-      "condensadores electrolíticos",
-      "papel impregnado",
-      "permitividade eléctrica",
-      "dieléctrico",
-      " mica ",
-      "cerámicos ",
-      "tensión",
-      "permitividade",
-      "condensadores",
-      "capacidade"
     ],
     "ten_ecuacions": false,
     "ten_figuras": false
@@ -45462,12 +45381,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "Henry-Faraday, lei",
+    "termo": "Henry-Faraday, lei de",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "Henry-Faraday, lei",
+            "termo": "Henry-Faraday, lei de",
             "definicion": "de Relaciona a forza electromotriz inducida nun circuíto coa variación do número de liñas de campo magnético que o atravesa, expresándose mediante a relaciónÉ dicir, a forza electromotriz inducida é igual á velocidade de cambio que, co tempo, experimenta o fluxo magnético ao través do circuíto. O signo menos refírese a coñecida como lei de Lenz. A lei de Henry-Faraday é a base dos procesos de conversión enerxética que empregan a inducción electromagnética en calquera central eléctrica, e constitúe a terceira ecuación de Maxwell podéndose escribir como(V. FEM). Recibe o nome en lembranza de J. Henry (1797-1878) e M. Faraday (1791-1867), quen descubriron esta relación de forma independente, aínda que tamén é coñecida como lei de inducción de Faraday.",
             "sinonimos": [],
             "simbolo": ""
@@ -49140,12 +49059,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "intensidade dunha onda.",
+    "termo": "intensidade dunha onda",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "intensidade dunha onda.",
+            "termo": "intensidade dunha onda",
             "definicion": "Defínese como a cantidade de enerxía que atravesa, na unidade de tempo, a unidade de superficie perpendicular á dirección de propagación da onda. É, pois, a potencia transmitida pola onda en cada unidade de superficie. A natureza desa enerxía depende do tipo de perturbación que define á onda e a unidade no SI é o W/m2, se ben pódense atopar varias magnitudes relacionadas: con respecto á luz pódense definir magnitudes radiométricas e fotométricas diferentes e, segundo o foco emisor, distínguese entre a intensidade radiante (para unha fonte de radiación puntual) ou a iluminación enerxética, para unha fonte non puntual. Xeralmente coa propagación da onda, afastándose do foco emisor, a súa intensidade sofre un amortecemento, por atenuación, debido a un reparto da mesma enerxía en superficies cada vez maiores, ou por absorción ou perda de enerxía, debido ás interaccións co medio no que se propaga a onda.V. intensidade sonora; sensación sonora.",
             "sinonimos": [],
             "simbolo": ""
@@ -58756,24 +58675,6 @@
       "mecánica cuántica ",
       "teoría cinética dos gases"
     ],
-    "ten_ecuacions": false,
-    "ten_figuras": false
-  },
-  {
-    "termo": "mecánica estatística",
-    "acepcions": [
-      {
-        "lingua": {
-          "gl": {
-            "termo": "mecánica estatística",
-            "definicion": "V. mecánica.",
-            "sinonimos": [],
-            "simbolo": ""
-          }
-        }
-      }
-    ],
-    "relacionadas": [],
     "ten_ecuacions": false,
     "ten_figuras": false
   },
@@ -72559,12 +72460,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "pixel",
+    "termo": "píxel",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "pixel",
+            "termo": "píxel",
             "definicion": "En informática, acrónimo de PICture Element (elemento de imaxe). Cada un dos puntos que forman a imaxe na pantalla dun ordenador. Nos monitores a cor, cada pixel corresponde realmente a tres puntos: vermello, azul e verde. V. modo gráfico; gráfico de mapa de bits.",
             "sinonimos": [],
             "simbolo": ""
@@ -85101,12 +85002,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "Ruhmkorff, carrete de",
+    "termo": "Rühmkorff, carrete de",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "Ruhmkorff, carrete de",
+            "termo": "Rühmkorff, carrete de",
             "definicion": "Bobina de inducción moi utilizada a finais do século XIX e principios do XX para alimentar tubos de descarga e os primeiros aparatos de raios X. Consta de dúas bobinas montadas sobre un eixe de ferro doce. A interrupción repetida dunha corrente continua dunha tensión baixa e de elevada intensidade, que alimenta a primeira bobina, induce na segunda bobina unha corrente alterna de baixa intensidade e varios miles de voltios de tensión. A apertura e peche do circuíto do que forma parte a primeira bobina conséguese mediante un electroimán alimentado polo mesmo circuíto.",
             "sinonimos": [],
             "simbolo": ""
@@ -86297,12 +86198,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "semiton",
+    "termo": "semitón",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "semiton",
+            "termo": "semitón",
             "definicion": "En música, intervalo que separa algunhas notas dunha escala musical como, p.e., na escala do DO maior é a separación do MI ao FA e do SI ao DO seguinte.",
             "sinonimos": [],
             "simbolo": ""
@@ -88013,13 +87914,13 @@
     "ten_figuras": false
   },
   {
-    "termo": "sistema óptico",
+    "termo": "sistema óptico centrado",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "sistema óptico",
-            "definicion": "centrado Sucesión de dioptrios esféricos cos centros situados sobre o mesmo eixe, que resulta un eixe de simetría e recibe o nome de eixe óptico do sistema.",
+            "termo": "sistema óptico centrado",
+            "definicion": "Sucesión de dioptrios esféricos cos centros situados sobre o mesmo eixe, que resulta un eixe de simetría e recibe o nome de eixe óptico do sistema.",
             "sinonimos": [],
             "simbolo": ""
           }
@@ -89152,44 +89053,6 @@
         "lingua": {
           "gl": {
             "termo": "spin",
-            "definicion": "spin.",
-            "sinonimos": [],
-            "simbolo": ""
-          }
-        }
-      }
-    ],
-    "relacionadas": [
-      "spin"
-    ],
-    "ten_ecuacions": false,
-    "ten_figuras": false
-  },
-  {
-    "termo": "spin isotópico",
-    "acepcions": [
-      {
-        "lingua": {
-          "gl": {
-            "termo": "spin isotópico",
-            "definicion": "V. isospin.",
-            "sinonimos": [],
-            "simbolo": ""
-          }
-        }
-      }
-    ],
-    "relacionadas": [],
-    "ten_ecuacions": false,
-    "ten_figuras": false
-  },
-  {
-    "termo": "spin",
-    "acepcions": [
-      {
-        "lingua": {
-          "gl": {
-            "termo": "spin",
             "definicion": "Sb. s. Característica cuántica, intrínseca das partículas subatómicas, asociada coa idea de momento angular de rotación. Mídese por medio dun número enteiro ou semienteiro, sendo a unidade o cuanto de momento angular. As partículas que posúen un spin semienteiro son os fermións, partículas constituíntes da materia como os electróns, protóns ou neutróns, de spin 1/2 ou -1/2 desa unidade, mentres que as que posúen un número enteiro desa unidade son os bosóns. O spin está relacionado coa simetría de rotación, de forma que canto maior é o spin dunha partícula, menor é a fracción de volta que se debe xirar esa partícula para que presente o aspecto inicial: nun bosón de spin 1 debe xirarse 360º e nun bosón de spin 2 consíguese ao xiralo 180º, mentres que nun fermión de spin ½ deberase xirar 720º para volver ao estado inicial. V. Pauli, principio de exclusión de; Fermi-Dirac, estatística de; Bose-Einstein, estatística de; número cuántico de spin.",
             "sinonimos": [],
             "simbolo": ""
@@ -89217,16 +89080,14 @@
         "lingua": {
           "gl": {
             "termo": "spin isotópico",
-            "definicion": "Isospín.",
+            "definicion": "V. isospin.",
             "sinonimos": [],
             "simbolo": ""
           }
         }
       }
     ],
-    "relacionadas": [
-      "Isospín"
-    ],
+    "relacionadas": [],
     "ten_ecuacions": false,
     "ten_figuras": false
   },
@@ -89488,12 +89349,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "Sturm, focais de.",
+    "termo": "Sturm, focais de",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "Sturm, focais de.",
+            "termo": "Sturm, focais de",
             "definicion": "V. astigmatismo.",
             "sinonimos": [],
             "simbolo": ""
@@ -89960,12 +89821,12 @@
     "ten_figuras": false
   },
   {
-    "termo": "superfluídez",
+    "termo": "superfluidez",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "superfluídez",
+            "termo": "superfluidez",
             "definicion": "Propiedade cuántica da materia que permite que certos fluídos se movan sen viscosidade aparente. O caso máis coñecido é o do helio-4 líquido cando se arrefría a temperaturas próximas ao cero absoluto, concretamente por debaixo dos 2,18 K (o chamado punto lambda). A superfluidez ocasiona que o He II presente unha serie de efectos cuánticos, observables a gran escala, como a súa capacidade de trepar polas paredes do recipiente que o contén. V. Bose, condensación de.",
             "sinonimos": [],
             "simbolo": ""
