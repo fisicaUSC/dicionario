@@ -18,21 +18,28 @@ Neste repositorio gárdanse os contidos do **Dicionario de Física** en formato 
 
 Poden xerarse os contidos en formato Typst a partir do JSON
 ```bash
-make contidos
+make contidos    # xera a lista de termos
+make vocabulario # xera a lista de vocabulario trilingüe
 ```
-o cal xera `dicionario/xerados/typst/contidos.typ`
+o cal xera `dicionario/xerados/typst/contidos.typ` e `dicionario/xerados/typst/vocabulario.typ` respectivamente.
 
 Pode xerarse unha **previsualización** dos contidos en formato HTML usando
 ```bash
 make borrador
 ```
-o cal crea `dicionario/xerados/html/*` e comparte ditos ficheiros en `127.0.0.1:3000/dicionario.html`. Moi útil para ir corrixindo cousas.
+o cal crea `dicionario/xerados/html/*` e comparte ditos ficheiros en `127.0.0.1:3000/dicionario.html`. Moi útil para ir corrixindo cousas. Crea automaticamente os contidos e o vocabulario se non existe.
 
 Pode xerarse un PDF usando
 ```bash
 make pdf # usar METODO=watch para a compilación continuada
 ```
-o cal crea `dicionario/xerados/pdf/dicionario.pdf`. O formato e estilo son temporais.
+o cal crea `dicionario/xerados/pdf/dicionario.pdf`. Crea automaticamente os contidos e o vocabulario se non existe. O formato e estilo son temporais.
+
+Ademais, engádense varias regras algo útiles:
+```bash
+make validar # valida o JSON co seu esquema
+make contar  # usa un filtro de JQ para contar os termos
+```
 
 ## Dependencias
 - Para todo, [[Make](https://www.gnu.org/software/make/)]

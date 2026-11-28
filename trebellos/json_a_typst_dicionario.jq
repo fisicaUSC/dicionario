@@ -1,4 +1,20 @@
 # Véxse o manual de JQ: https://jqlang.org/manual/
+# O que fai isto é xerar texto en formato Typst a partires do JSON, é dicir:
+#
+# { "termo": "...", "acepcions": [{"lingua": {"gl":{...}}}]}
+# --->
+# #letra("A")
+# #termo(
+#     denominacion: "Anotop At",
+#     acepcions: (
+#         (
+#             definicion : [...],
+#             simbolo    : none,
+#             sinonimos  : ("...")
+#         ),
+#     ),
+#     relacionadas : ("...", "...")
+# )
 
 # Pasa letras en maiúscula a minúscula, e quita acentos
 def simplifica_letra:
@@ -138,7 +154,7 @@ def filtro:
 ;
 
 def json_a_typst(datos):
-    "#import(\"/estilo.typ\"): *\n",
+    "#import(\"/funcions.typ\"): *\n",
     ( datos | filtro )
 ;
 
