@@ -168,7 +168,7 @@
         else if n == 0 { text(fill: rgb("#AA0000"),[_#str(it.dest)_]) } // o termo non está (ou está mal escrito)
         else if n > 1  { text(fill: rgb("#00AA00"),[_#str(it.dest)_]) } // está máis dunha vez
     }
-    set columns(gutter: 1cm)
+    set columns(3, gutter: 1cm)
     show: columns
     doc
 }
