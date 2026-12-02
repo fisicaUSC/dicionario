@@ -158,18 +158,39 @@
     set page(
         margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
         binding : left,
-        footer  : crear_pe()
+        footer  : crear_pe(),
+        header  : context {
+            let n = counter(page).get().first()
+            let bloque = block(
+                width: 100%+2em,
+                grid(
+                    columns: (50%, 50%),
+                    rows   : (1em, 3pt),
+                    align  : (left, right),
+                    grid.cell(
+                        x: if calc.even(n) {0} else {1}, y: 0,
+                        smallcaps[Vocabulario]
+                    ),
+                    grid.cell(
+                        x: if calc.even(n) {0} else {1}, y: 1,
+                        line(length: 50%, stroke: 0.6pt)
+                    )
+                )
+            )
+            if calc.even(n) { set align(right); bloque }
+            else            { set align(left); bloque}
+        }
     )
     set par(justify: false, first-line-indent: 0pt)
     set text(size: 11pt, lang: "gl", font: "Common Serif")
     show link: it => {
         // obtemos cantos destinos ten o ligazón
         let n = query(it.dest).len()
-        if n == 1      { text(fill: rgb("#0000AA"),[_#it;_]) }          // o termo está unha vez
-        else if n == 0 { text(fill: rgb("#AA0000"),[_#str(it.dest)_]) } // o termo non está (ou está mal escrito)
-        else if n > 1  { text(fill: rgb("#00AA00"),[_#str(it.dest)_]) } // está máis dunha vez
+        if n == 1      { text(fill: rgb("#0000AA"), it) }           // o termo está unha vez
+        else if n == 0 { text(fill: rgb("#AA0000"), str(it.dest)) } // o termo non está (ou está mal escrito)
+        else if n > 1  { text(fill: rgb("#00AA00"), str(it.dest)) } // está máis dunha vez
     }
-    set columns(3, gutter: 1cm)
+    set columns(gutter: 2cm)
     show: columns
     doc
 }
@@ -210,6 +231,7 @@
         show: estilo_termos
         include("/xerados/typst/termos.typ")
     }
+    // :FACER: Cambiar depth de Termos e Vocabulario, engadir headings nas seccións (frontmatter, etc.)
     if vocabulario {
         show: estilo_vocabulario
         include("/xerados/typst/vocabulario.typ")
@@ -404,12 +426,12 @@
     en: none,
 ) = {
     // :FACER: ao ter os contidos finais, engadir 'asserts'
-    // :FACER: headings cos termos en galego. Cambiar depth de Termos e
-    //         Vocabulario, engadir headings nas seccións (frontmatter, etc.)
-    [
-        GL: *#gl*\
-        ES: #es\
-        EN: #en\
-        #linebreak()
-    ]
+    block(
+        [
+            #text(size: 1.1em, [*#link(label(gl), gl)*])\
+            es: _#es;_\
+            en: _#en;_
+            #v(1em)
+        ]
+    )
 }
