@@ -39,14 +39,14 @@ dicionario/xerados/pdf/dicionario.pdf: $(DEPENDENCIAS_PDF)
 
 # Xera os termos do dicionario en formato Typst, a partir do JSON
 termos: dicionario/xerados/typst/termos.typ
-dicionario/xerados/typst/termos.typ: RI.json
+dicionario/xerados/typst/termos.typ: RI.json trebellos/json_a_typst_termos.jq
 	$(shell mkdir -p dicionario/xerados/typst)
 	jq -r -f trebellos/json_a_typst_termos.jq $^ > dicionario/xerados/typst/termos.typ
 
 
 # Xera os contidos do vocabulario trilingüe en formato Typst, a partir do JSON
 vocabulario: dicionario/xerados/typst/vocabulario.typ
-dicionario/xerados/typst/vocabulario.typ: RI.json
+dicionario/xerados/typst/vocabulario.typ: RI.json trebellos/json_a_typst_vocabulario.jq
 	$(shell mkdir -p dicionario/xerados/typst)
 	jq -r -f trebellos/json_a_typst_vocabulario.jq $^ > dicionario/xerados/typst/vocabulario.typ
 
