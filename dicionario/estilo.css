@@ -34,7 +34,7 @@ div.relacionadas span.dest-0 {
 }
 /* Palabras relacionadas que SI teñen termo correspondente */
 div.relacionadas span.dest-1 * {
-    color: #0000AA;
+    color: #000000;
     text-decoration: none; /* quitar o subraiado */
 }
 /* Palabras relacionadas que teñen VARIOS termo correspondentes */

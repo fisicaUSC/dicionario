@@ -143,7 +143,7 @@
     show link: it => {
         // obtemos cantos destinos ten o ligazón
         let n = query(it.dest).len()
-        if n == 1      { text(fill: rgb("#0000AA"),[_#it;_]) }          // o termo está unha vez
+        if n == 1      { text(fill: rgb("#000000"),[_#it;_]) }          // o termo está unha vez
         else if n == 0 { text(fill: rgb("#AA0000"),[_#str(it.dest)_]) } // o termo non está (ou está mal escrito)
         else if n > 1  { text(fill: rgb("#00AA00"),[_#str(it.dest)_]) } // está máis dunha vez
     }
@@ -186,7 +186,7 @@
     show link: it => {
         // obtemos cantos destinos ten o ligazón
         let n = query(it.dest).len()
-        if n == 1      { text(fill: rgb("#0000AA"), it) }           // o termo está unha vez
+        if n == 1      { text(fill: rgb("#000000"), it) }           // o termo está unha vez
         else if n == 0 { text(fill: rgb("#AA0000"), str(it.dest)) } // o termo non está (ou está mal escrito)
         else if n > 1  { text(fill: rgb("#00AA00"), str(it.dest)) } // está máis dunha vez
     }
