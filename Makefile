@@ -6,7 +6,7 @@ SHELL := bash
 METODO := compile
 DEPENDENCIAS_PDF := \
 	RI.json                                  \
-	dicionario/xerados/typst/termos.typ    \
+	dicionario/xerados/typst/termos.typ      \
 	dicionario/xerados/typst/vocabulario.typ \
 	dicionario/fontes/*                      \
 	dicionario/figuras/*                     \

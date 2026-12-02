@@ -123,6 +123,7 @@
 
 // Función que aplica o estilo aos termos do PDF
 #let estilo_termos(doc) = {
+    // :FACER: estilo xeral con metadatos
     set page(
         margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
         binding : left,
