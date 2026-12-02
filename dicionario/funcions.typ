@@ -64,20 +64,18 @@
 // Xera as páxinas con licencias e dereitos de uso
 #let crear_dereitos() = {
     set page(
-        margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
-        binding : left,
+        margin: (outside: 2cm, inside: 2cm, top: 1.5cm, bottom: 1.5cm),
     )
-    [DEREITOS]
+    rect(width: 100%, height: 100%, [DEREITOS])
 }
 
 
 // Xera as páxinas de agradecementos
 #let crear_agradecementos() = {
     set page(
-        margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
-        binding : left,
+        margin: (outside: 2cm, inside: 2cm, top: 1.5cm, bottom: 1.5cm),
     )
-    [AGRADECEMENTOS]
+    rect(width: 100%, height: 100%, [AGRADECEMENTOS])
 }
 
 
@@ -126,7 +124,7 @@
     // :FACER: estilo xeral con metadatos
     set page(
         margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
-        binding : left,
+        binding : right,
         header  : crear_cabeceira(),
         footer  : crear_pe()
     )
@@ -227,6 +225,7 @@
     if portada { crear_portada() }
     if dereitos { crear_dereitos() }
     if agradecementos { crear_agradecementos() }
+    counter(page).update(1)
     if termos {
         show: estilo_termos
         include("/xerados/typst/termos.typ")
