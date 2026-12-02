@@ -8,7 +8,7 @@
 //     crear_agradecementos() -> crea a páxina de agradecementos
 //     crear_cabeceira()      -> función auxiliar para crear as cabeceiras
 //     crear_pe()             -> función auxiliar para crear os pes de páxina
-//     estilo_contidos()      -> aplica estilo aos contidos (TERMOS) do dicionario
+//     estilo_termos()        -> aplica estilo aos termos do dicionario
 //     estilo_vocabulario()   -> aplica estilo ao vocabulario trilingüe
 //     crear_bibliografia()   -> crea as páxinas da bibliografía
 //     crear_contraportada()  -> crea o contido da contraportada
@@ -121,8 +121,8 @@
 }
 
 
-// Función que aplica o estilo aos contidos do PDF (aos TERMOS)
-#let estilo_contidos(doc) = {
+// Función que aplica o estilo aos termos do PDF
+#let estilo_termos(doc) = {
     set page(
         margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
         binding : left,
@@ -197,7 +197,7 @@
     portada        : true,
     dereitos       : true,
     agradecementos : true,
-    contidos       : true,
+    termos         : true,
     vocabulario    : true,
     bibliografia   : true,
     contraportada  : true
@@ -205,9 +205,9 @@
     if portada { crear_portada() }
     if dereitos { crear_dereitos() }
     if agradecementos { crear_agradecementos() }
-    if contidos {
-        show: estilo_contidos
-        include("/xerados/typst/contidos.typ")
+    if termos {
+        show: estilo_termos
+        include("/xerados/typst/termos.typ")
     }
     if vocabulario {
         show: estilo_vocabulario
@@ -248,15 +248,15 @@
 
 // Usa o estilo do borrador e xera os ficheiros HTML e OTF (fontes)
 #let crear_borrador(
-    contidos    : true,
+    termos      : true,
     vocabulario : true
 ) = {
     document(
         "/dicionario.html",
         {
             show: estilo_borrador
-            if contidos {
-                include("/xerados/typst/contidos.typ")
+            if termos {
+                include("/xerados/typst/termos.typ")
             }
             // :FACER: link no HTML para o vocabulario
             if vocabulario {

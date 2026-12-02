@@ -13,7 +13,7 @@
             portada        : true,
             dereitos       : true,
             agradecementos : true,
-            contidos       : true,
+            termos         : true,
             vocabulario    : true,
             bibliografia   : true,
             contraportada  : true
@@ -23,7 +23,7 @@
     // ficheiros hai que usar 'target() == html'
     } else if target() == "bundle" {
         crear_borrador(
-            contidos    : true,
+            termos      : true,
             vocabulario : true
         )
     }

@@ -1,12 +1,12 @@
 SHELL := bash
 
-.PHONY: filtrar contar contidos borrador validar vocabulario
+.PHONY: filtrar contar termos borrador validar vocabulario
 .PRECIOUS: dicionario/xerados/html/dicionario.html
 
 METODO := compile
 DEPENDENCIAS_PDF := \
 	RI.json                                  \
-	dicionario/xerados/typst/contidos.typ    \
+	dicionario/xerados/typst/termos.typ    \
 	dicionario/xerados/typst/vocabulario.typ \
 	dicionario/fontes/*                      \
 	dicionario/figuras/*                     \
@@ -37,11 +37,11 @@ dicionario/xerados/pdf/dicionario.pdf: $(DEPENDENCIAS_PDF)
 	typst $(METODO) $(OPCIONS_PDF) dicionario/dicionario.typ dicionario/xerados/pdf/dicionario.pdf
 
 
-# Xera os contidos do dicionario en formato Typst, a partir do JSON
-contidos: dicionario/xerados/typst/contidos.typ
-dicionario/xerados/typst/contidos.typ: RI.json
+# Xera os termos do dicionario en formato Typst, a partir do JSON
+termos: dicionario/xerados/typst/termos.typ
+dicionario/xerados/typst/termos.typ: RI.json
 	$(shell mkdir -p dicionario/xerados/typst)
-	jq -r -f trebellos/json_a_typst_dicionario.jq $^ > dicionario/xerados/typst/contidos.typ
+	jq -r -f trebellos/json_a_typst_termos.jq $^ > dicionario/xerados/typst/termos.typ
 
 
 # Xera os contidos do vocabulario trilingüe en formato Typst, a partir do JSON
