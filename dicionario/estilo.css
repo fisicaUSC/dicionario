@@ -27,6 +27,12 @@ math {
 div.nova-letra {
     background-color: #CCCCCC;
 }
+div.vocabulario div.vocabulario-gl * {
+    color: #000000;
+    font-family: "Common Serif";
+    font-style: normal;
+    text-decoration: none;
+}
 
 /* Palabras relacionadas que NON teñen termo correspondente */
 div.relacionadas span.dest-0 {

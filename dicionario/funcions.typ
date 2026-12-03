@@ -424,14 +424,26 @@
     gl: none,
     es: none,
     en: none,
-) = {
+) = context {
+    if target() == "paged" {
     // :FACER: ao ter os contidos finais, engadir 'asserts'
-    block(
-        [
-            #text(size: 1.1em, [*#link(label(gl), gl)*])\
-            es: _#es;_\
-            en: _#en;_
-            #v(1em)
-        ]
-    )
+        block(
+            [
+                #text(size: 1.1em, [*#link(label(gl), gl)*])\
+                es: _#es;_\
+                en: _#en;_
+                #v(1em)
+            ]
+        )
+    } else if target() == "html" {
+        html.div(
+            class: "vocabulario",
+            {
+                html.div(class: "vocabulario-gl", [*#link(label(gl), gl)*])
+                html.div(class: "vocabulario-es", [es: _#es;_])
+                html.div(class: "vocabulario-en", [en: _#en;_])
+                linebreak()
+            }
+        )
+    }
 }
