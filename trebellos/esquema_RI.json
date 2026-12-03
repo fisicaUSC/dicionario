@@ -1,30 +1,6 @@
 {
   "title": "Entradas do dicionario",
   "description": "Contidos do dicionario",
-  "$defs": {
-    "info": {
-      "type": "object",
-      "required": [
-          "definicion",
-          "termo",
-          "sinonimos",
-          "simbolo"
-      ],
-      "additionalProperties": false,
-      "properties": {
-        "termo"       : { "type": "string" },
-        "definicion"  : { "type": "string", "pattern": "^.*$" },
-        "clase"       : { "enum": [ "substantivo", "adxectivo", "verbo", "frase sustantiva", "" ] },
-        "xenero"      : { "enum": [ "masculino", "feminino", "" ] },
-        "numero"      : { "enum": [ "singular", "plural", "" ] },
-        "forma"       : { "enum": [ "principal", "variante", "rexeitada", "" ] },
-        "abreviacion" : { "type": "string" },
-        "simbolo"     : { "type": "string" },
-        "sinonimos"   : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
-        "fontes"      : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } }
-      }
-    }
-  },
   "type": "array",
   "uniqueItems": true,
   "items": {
@@ -45,12 +21,66 @@
           "properties": {
             "lingua": {
               "type": "object",
-              "required": [ "gl" ],
+              "required": [ "gl", "en", "es" ],
               "additionalProperties": false,
               "properties": {
-                "gl": { "type": "object", "$ref": "#/$defs/info" },
-                "en": { "type": "object", "$ref": "#/$defs/info" },
-                "es": { "type": "object", "$ref": "#/$defs/info" }
+                "gl": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [ "termo", "definicion", "simbolo", "sinonimos", "fontes", "xenero", "numero", "tipo", "valor", "clase", "rexistro", "abreviacion" ],
+                  "properties": {
+                    "termo"       : { "type": "string" },
+                    "definicion"  : { "type": "string", "pattern": "^.*$" },
+                    "simbolo"     : { "type": "string" },
+                    "sinonimos"   : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
+                    "fontes"      : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
+                    "xenero"      : { "enum": [ "" , "masculino"   , "feminino"                                             ] } ,
+                    "numero"      : { "enum": [ "" , "singular"    , "plural"                                               ] } ,
+                    "tipo"        : { "enum": [ "" , "principal"   , "variante"  , "sinónimo"                               ] } ,
+                    "valor"       : { "enum": [ "" , "PFRD"        , "ADMT"      , "RXTD"                                   ] } ,
+                    "clase"       : { "enum": [ "" , "substantivo" , "adxectivo" , "verbo"    , "frase substantiva"         ] } ,
+                    "rexistro"    : { "enum": [ "" , "t"           , "p"         , "v"        , "n"                 , "e"   ] } ,
+                    "abreviacion" : { "enum": [ "" , "abrev"       , "sg"        , "comp"     , "acurt"             , "acr" ] }
+                  }
+                },
+                "en": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [ "termo" ],
+                  "properties": {
+                    "termo"       : { "type": "string" },
+                    "definicion"  : { "type": "string", "pattern": "^.*$" },
+                    "simbolo"     : { "type": "string" },
+                    "sinonimos"   : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
+                    "fontes"      : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
+                    "xenero"      : { "enum": [ "" , "masculino"   , "feminino"                                             ] } ,
+                    "numero"      : { "enum": [ "" , "singular"    , "plural"                                               ] } ,
+                    "tipo"        : { "enum": [ "" , "principal"   , "variante"  , "sinónimo"                               ] } ,
+                    "valor"       : { "enum": [ "" , "PFRD"        , "ADMT"      , "RXTD"                                   ] } ,
+                    "clase"       : { "enum": [ "" , "substantivo" , "adxectivo" , "verbo"    , "frase substantiva"         ] } ,
+                    "rexistro"    : { "enum": [ "" , "t"           , "p"         , "v"        , "n"                 , "e"   ] } ,
+                    "abreviacion" : { "enum": [ "" , "abrev"       , "sg"        , "comp"     , "acurt"             , "acr" ] }
+                  }
+                },
+                "es": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [ "termo" ],
+                  "properties": {
+                    "termo"       : { "type": "string" },
+                    "definicion"  : { "type": "string", "pattern": "^.*$" },
+                    "simbolo"     : { "type": "string" },
+                    "sinonimos"   : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
+                    "fontes"      : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
+                    "xenero"      : { "enum": [ "" , "masculino"   , "feminino"                                             ] } ,
+                    "numero"      : { "enum": [ "" , "singular"    , "plural"                                               ] } ,
+                    "tipo"        : { "enum": [ "" , "principal"   , "variante"  , "sinónimo"                               ] } ,
+                    "valor"       : { "enum": [ "" , "PFRD"        , "ADMT"      , "RXTD"                                   ] } ,
+                    "clase"       : { "enum": [ "" , "substantivo" , "adxectivo" , "verbo"    , "frase substantiva"         ] } ,
+                    "rexistro"    : { "enum": [ "" , "t"           , "p"         , "v"        , "n"                 , "e"   ] } ,
+                    "abreviacion" : { "enum": [ "" , "abrev"       , "sg"        , "comp"     , "acurt"             , "acr" ] }
+                  }
+                }
               }
             },
             "areas": { "type": "array", "items": { "type": "string" } }
@@ -58,8 +88,8 @@
         }
       },
       "relacionadas": { "type": "array", "items": { "type": "string" } },
-      "ten_ecuacions" : { "type": "boolean" },
-      "ten_figuras" : { "type": "boolean" }
+      "ten_ecuacions": { "type": "boolean" },
+      "ten_figuras": { "type": "boolean" }
     }
   }
 }
