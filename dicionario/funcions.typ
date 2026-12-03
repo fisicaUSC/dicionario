@@ -61,7 +61,7 @@
 #let crear_cabeceira() = context {
     // Se a caché está baleira, engadímoslle os termos
     if _termos_cache.get() == none {
-        let termos = query(heading.where(level: 2))
+        let termos = query(heading.where(level: 3))
         _termos_cache.update(_ => termos)
     // Unha vez non esté baleira
     } else if _termos_cache.get() != none {
@@ -119,6 +119,7 @@
     }
     show heading.where(level: 2): set text(size: 11pt) // termos (headings de nivel 2)
     set columns(gutter: 1cm)
+    heading(depth: 1, hide[Termos])
     show: columns
     doc
 }
@@ -160,6 +161,7 @@
         else if n > 1  { text(fill: rgb("#00AA00"), str(it.dest)) } // está máis dunha vez
     }
     set columns(gutter: 2cm)
+    heading(depth: 1, hide[Vocabulario])
     show: columns
     doc
 }
@@ -188,7 +190,6 @@
         include("/xerados/typst/termos.typ")
     }
 
-    // :FACER: Cambiar depth de Termos e Vocabulario, engadir headings nas seccións (frontmatter, etc.)
     if vocabulario {
         show: estilo_vocabulario
         include("/xerados/typst/vocabulario.typ")
@@ -276,7 +277,7 @@
     // Caso de xerar un PDF
     if target() == "paged" {
         // O termo, movido un chisco á esquerda
-        box[#move(dx: -1em, [#heading(depth: 2, denominacion)#label(denominacion)])]
+        box[#move(dx: -1em, [#heading(depth: 3, denominacion)#label(denominacion)])]
         // iteramos polas distintas acepcións
         for (i, acepcion) in acepcions.enumerate(start: 1) {
             let d = acepcion.definicion
@@ -308,7 +309,7 @@
                 // O termo
                 html.div(
                     class: "termo",
-                    html.strong([#denominacion#label(denominacion)])
+                    html.strong([#heading(depth: 3, denominacion)#label(denominacion)])
                 )
                 // As acepcions
                 for (i, acepcion) in acepcions.enumerate(start: 1) {
@@ -358,13 +359,13 @@
             width  : 100%,
             stroke : 2pt + luma(60%),
             radius : 5pt,
-            heading(depth: 1, text(size: 2em, fill: luma(60%), letra))
+            heading(depth: 2, text(size: 2em, fill: luma(60%), letra))
         )
     } else if target() == "html" {
         html.div(
             class: "nova-letra",
             {
-                heading(depth: 1, strong(letra))
+                heading(depth: 2, strong(letra))
             }
         )
     }
@@ -382,6 +383,7 @@
     es: none,
     en: none,
 ) = context {
+    // :FACER: engadir tex(lang: "es/en")
     if target() == "paged" {
     // :FACER: ao ter os contidos finais, engadir 'asserts'
         block(
