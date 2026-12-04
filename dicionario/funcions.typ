@@ -3,15 +3,11 @@
 // Inclúense
 //
 // Para o PDF:
-//     crear_portada()        -> crea a portada do PDF
-//     crear_dereitos()       -> crea as páxinas de dereitos e licencias
-//     crear_agradecementos() -> crea a páxina de agradecementos
 //     crear_cabeceira()      -> función auxiliar para crear as cabeceiras
 //     crear_pe()             -> función auxiliar para crear os pes de páxina
+//     estilo_xeral_pdf()     -> estilo xeral para o PDF (lingua, script, bind, metadatos, etc.)
 //     estilo_termos()        -> aplica estilo aos termos do dicionario
 //     estilo_vocabulario()   -> aplica estilo ao vocabulario trilingüe
-//     crear_bibliografia()   -> crea as páxinas da bibliografía
-//     crear_contraportada()  -> crea o contido da contraportada
 //     crear_pdf()            -> xunta todo e xera o PDF
 //
 // Para o borrador en HTML:
@@ -25,59 +21,36 @@
 //
 //%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+#import("/datos.typ"): informacion_dicionario as datos
 
-// Función que xera a portada do dicionario
-#let crear_portada() = {
-    set page( fill: cmyk(0%, 100%, 100%, 20%), margin: 1cm)
-    set text(fill: white)
-    // A portada é un GRID de 4x1, con máis GRIDs adentro
-    grid(
-        columns : (100%),
-        rows    : (20%, 40%, 20%, 20%),
-        grid.cell( x:0,y:0, { set align(center + top); circle(stroke: white) }),
-        grid.cell(
-            x:0,y:1,
-            grid(
-                columns    : 100%,
-                rows       : (2cm, 3pt, 4cm),
-                row-gutter : 0.3cm,
-                align      : (left, left + horizon, left),
-                grid.cell( x:0, y:0, text(size: 2cm, [Dicionario])),
-                grid.cell( x:0, y:1, line(length: 90%, stroke: 3pt + white)),
-                grid.cell(
-                    x:0, y:2,
-                    grid(
-                        rows: 1,
-                        columns: 2,
-                        grid.cell( x:0,y:0, text(size: 2cm, [#h(1cm)de])),
-                        grid.cell( x:1,y:0, text(size: 4cm, stretch: 75%, [#h(1cm)Física]))
-                    )
-                )
-            )
-        ),
-        grid.cell( x:0,y:2, { set align(center + bottom); circle(stroke: white) }),
-        grid.cell( x:0,y:3, { set align(center + bottom); circle(stroke: white) })
+
+// Estilo xeral do PDF, que aplica a TODO o documento
+#let estilo_xeral_pdf(doc) = {
+    set document(
+        title       : "Dicionario de Física",
+        author      : datos.autoria,
+        description : "Segunda edición do Dicionario de Física. Inlúe case 5000 termos en galego cas súas respectivas definicións, e tamén as traduccións ao Castelán e Inglés",
+        keywords    : ("dicionario","vocabulario","física","divulgación","galego"),
+        date        : datetime.today()
     )
-}
-
-
-// Xera as páxinas con licencias e dereitos de uso
-#let crear_dereitos() = {
     set page(
-        margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
-        binding : left,
+        paper   : "a4",
+        binding : left
     )
-    [DEREITOS]
-}
-
-
-// Xera as páxinas de agradecementos
-#let crear_agradecementos() = {
-    set page(
-        margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
-        binding : left,
+    set text(
+        size      : 11pt,
+        font      : "Common Serif",
+        weight    : 450,
+        lang      : "gl", // https://en.wikipedia.org/wiki/ISO_639
+        fallback  : false,
+        style     : "normal",
+        features  : (liga : 1, kern : 1), // https://en.wikipedia.org/wiki/List_of_typographic_features
+        region    : "ES", // https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+        script    : "latn", // https://en.wikipedia.org/wiki/ISO_15924
+        dir       : ltr, // dirección do texto, de esquerda a dereita
     )
-    [AGRADECEMENTOS]
+    show math.equation: set text(font: "Libertinus Math")
+    doc
 }
 
 
@@ -120,19 +93,16 @@
     else { align(right, [*#num*]) }
 }
 
-
 // Función que aplica o estilo aos termos do PDF
 #let estilo_termos(doc) = {
-    // :FACER: estilo xeral con metadatos
+    pagebreak(to: "odd")
+    counter(page).update(1)
     set page(
         margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
-        binding : left,
         header  : crear_cabeceira(),
         footer  : crear_pe()
     )
     set par(justify: true, first-line-indent: 0pt)
-    set text(size: 11pt, lang: "gl", font: "Common Serif")
-    show math.equation: set text(font: "Libertinus Math")
     show image: rect.with(inset: 1pt, radius: 2pt, stroke: 0.5pt + luma(60%))
     set image(width: 100%)
     // Ligazóns. Por agora, so as uso para as palabras relacionadas. Por exemplo,
@@ -147,6 +117,7 @@
         else if n == 0 { text(fill: rgb("#AA0000"),[_#str(it.dest)_]) } // o termo non está (ou está mal escrito)
         else if n > 1  { text(fill: rgb("#00AA00"),[_#str(it.dest)_]) } // está máis dunha vez
     }
+    show heading.where(level: 2): set text(size: 11pt) // termos (headings de nivel 2)
     set columns(gutter: 1cm)
     show: columns
     doc
@@ -157,7 +128,6 @@
 #let estilo_vocabulario(doc) = {
     set page(
         margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
-        binding : left,
         footer  : crear_pe(),
         header  : context {
             let n = counter(page).get().first()
@@ -182,7 +152,6 @@
         }
     )
     set par(justify: false, first-line-indent: 0pt)
-    set text(size: 11pt, lang: "gl", font: "Common Serif")
     show link: it => {
         // obtemos cantos destinos ten o ligazón
         let n = query(it.dest).len()
@@ -196,25 +165,8 @@
 }
 
 
-// Xera as páxinas ca bibliografía
-#let crear_bibliografia() = {
-    set page(
-        margin  : (outside: 2cm, inside: 1cm, top: 1.5cm, bottom: 1.5cm),
-        binding : left,
-    )
-    [BIBLIOGRAFIA]
-}
-
-
-// Xera a contraportada
-#let crear_contraportada() = {
-    set page( fill: cmyk(0%, 100%, 100%, 20%), margin: 1cm)
-    set text(fill: white)
-    [CONTRAPORTADA]
-}
-
-
-// Xunta todas as funcións anteriores e xera o PDF
+// Xunta todas as partes do dicionario e xera o PDF, aplicando os estilos
+// correspondentes a cada unha das partes.
 #let crear_pdf(
     portada        : true,
     dereitos       : true,
@@ -224,20 +176,26 @@
     bibliografia   : true,
     contraportada  : true
 ) = {
-    if portada { crear_portada() }
-    if dereitos { crear_dereitos() }
-    if agradecementos { crear_agradecementos() }
+
+    show: estilo_xeral_pdf
+
+    if portada        { include("/partes/portada.typ") }
+    if dereitos       { include("/partes/dereitos.typ") }
+    if agradecementos { include("/partes/agradecementos.typ") }
+
     if termos {
         show: estilo_termos
         include("/xerados/typst/termos.typ")
     }
+
     // :FACER: Cambiar depth de Termos e Vocabulario, engadir headings nas seccións (frontmatter, etc.)
     if vocabulario {
         show: estilo_vocabulario
         include("/xerados/typst/vocabulario.typ")
     }
-    if bibliografia { crear_bibliografia() }
-    if contraportada { crear_contraportada() }
+
+    if bibliografia  { include("/partes/bibliografia.typ") }
+    if contraportada { include("/partes/contraportada.typ") }
 }
 
 
@@ -317,7 +275,6 @@
 ) = context {
     // Caso de xerar un PDF
     if target() == "paged" {
-        show heading.where(level: 2): set text(size: 11pt)
         // O termo, movido un chisco á esquerda
         box[#move(dx: -1em, [#heading(depth: 2, denominacion)#label(denominacion)])]
         // iteramos polas distintas acepcións

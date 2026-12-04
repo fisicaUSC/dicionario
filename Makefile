@@ -10,7 +10,9 @@ DEPENDENCIAS_PDF := \
 	dicionario/xerados/typst/vocabulario.typ \
 	dicionario/fontes/*                      \
 	dicionario/figuras/*                     \
+	dicionario/partes/*                      \
 	dicionario/funcions.typ                  \
+	dicionario/datos.typ                     \
 	dicionario/dicionario.typ
 OPCIONS_PDF := \
 	--pdf-tagged=true             \
