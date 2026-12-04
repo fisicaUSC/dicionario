@@ -440,8 +440,8 @@
             class: "vocabulario",
             {
                 html.div(class: "vocabulario-gl", [*#link(label(gl), gl)*])
-                html.div(class: "vocabulario-es", [es: _#es;_])
-                html.div(class: "vocabulario-en", [en: _#en;_])
+                html.div(class: "vocabulario-es", text(lang: "es", [es: _#es;_]))
+                html.div(class: "vocabulario-en", text(lang: "en", [en: _#en;_]))
                 linebreak()
             }
         )
