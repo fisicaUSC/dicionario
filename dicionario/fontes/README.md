@@ -1,8 +1,22 @@
+Resumo das varias fontes usadas neste proxecto, versións, URL de descarga e licencias
+
 - Common Serif
   - VERSION: `1.048`
   - DESCARGAS: https://github.com/StefanPeev/Common-Serif
-  - LICENCIA: [SIL OFL](https://ctan.org/license/ofl)
+  - LICENCIA: [SIL OFL](http://scripts.sil.org/OFL)
 - Libertinus
   - VERSIÓN: `7.051`
   - DESCARGAS: https://github.com/alerque/libertinus
-  - LICENCIA: [SIL OFL](https://ctan.org/license/ofl)
+  - LICENCIA: [SIL OFL](http://scripts.sil.org/OFL)
+- Roboto Flex
+  - VERSIÓN: `3.200`
+  - DESCARGAS: https://fonts.google.com/specimen/Roboto+Flex
+  - LICENCIA: [SIL OFL](https://scripts.sil.org/OFL)
+- Roboto Slab
+  - VERSIÓN: `2.002`
+  - DESCARGAS: https://fonts.google.com/specimen/Roboto+Slab
+  - LICENCIA: [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt)
+- Fira Code NF
+  - VERSIÓN: `3.5.1`
+  - DESCARGAS: https://github.com/ryanoasis/nerd-fonts/releases/
+  - LICENCIA: [SIL OFL](http://scripts.sil.org/OFL)

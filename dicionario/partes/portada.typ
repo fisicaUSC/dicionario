@@ -6,32 +6,87 @@
 #grid(
     columns : (100%),
     rows    : (20%, 40%, 20%, 20%),
+    // stroke  : 1pt + white,
     grid.cell( x:0,y:0, { set align(center + top); circle(stroke: white) }),
     grid.cell(
         x:0,y:1,
         grid(
             columns    : 100%,
-            rows       : (2cm, 3pt, 4cm),
+            rows       : (2cm, 3pt, 4cm, 3pt, 2cm),
             row-gutter : 0.3cm,
-            align      : (left, left + horizon, left),
-            grid.cell( x:0, y:0, text(size: 2cm, [Dicionario])),
-            grid.cell( x:0, y:1, line(length: 90%, stroke: 3pt + white)),
+            // stroke     : 1pt + black,
+            grid.cell(
+                x:0, y:0,
+                {
+                    set align(left + horizon)
+                    text(
+                        size     : 2cm,
+                        weight   : 450,
+                        font     : ("Libertinus Serif Initials", "Common Serif"),
+                        fallback : false,
+                        smallcaps[Dicionario],
+                    )
+                }
+            ),
+            grid.cell(
+                x:0, y:1,
+                {
+                    set align(left + horizon)
+                    line(length: 60%, stroke: 3pt + white)
+                }
+            ),
             grid.cell(
                 x:0, y:2,
-                grid(
-                    rows: 1,
-                    columns: 2,
-                    grid.cell( x:0,y:0, text(size: 2cm, [#h(1cm)de])),
-                    grid.cell( x:1,y:0, text(size: 4cm, stretch: 75%, [#h(1cm)Física]))
-                )
-            )
+                {
+                    set align(center + horizon)
+                    grid(
+                        rows    : 1,
+                        columns : 2,
+                        grid.cell(x:0,y:0, text(size: 2cm, [de])),
+                        grid.cell(
+                            x:1, y:0,
+                            text(
+                                size     : 4cm,
+                                weight   : 450,
+                                font     : ("Libertinus Serif Initials", "Common Serif"),
+                                fallback : false,
+                                smallcaps[Física],
+                            )
+                        )
+                    )
+                }
+            ),
+            grid.cell(
+                x:0, y:3,
+                {
+                    set align(right + horizon)
+                    line(length: 60%, stroke: 3pt + white)
+                }
+            ),
+            grid.cell(
+                x:0, y:4,
+                {
+                    set align(right + horizon)
+                    text(
+                        size     : 2cm,
+                        weight   : 450,
+                        font     : ("Libertinus Serif Initials", "Common Serif"),
+                        fallback : false,
+                        smallcaps[Galego]
+                    )
+                }
+            ),
         )
     ),
     grid.cell(
         x:0, y:2,
         {
             set align(center + bottom)
-            set text(size: 1.5em)
+            set text(
+                size   : 1.5em,
+                weight : 350,
+                font   : "Roboto Slab",
+            )
             datos.autoria.join("\n")
         },
     ),
