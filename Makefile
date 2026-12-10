@@ -73,3 +73,9 @@ validar:
 filtrar:
 	uv run trebellos/filtro_XML_JSON/filtro_XML_JSON.py
 	uv run trebellos/validador_json.py trebellos/filtro_XML_JSON/xerados/RI.json
+
+
+# Eliminar os ficheiros produto da compilación
+limpar:
+	rm -rf dicionario/xerados/
+	rm -rf trebellos/filtro_XML_JSON/xerados/

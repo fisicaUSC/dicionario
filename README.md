@@ -39,6 +39,7 @@ Ademais, engádense varias regras algo útiles:
 ```bash
 make validar # valida o JSON co seu esquema
 make contar  # usa un filtro de JQ para contar os termos
+make limpar  # elimina os ficheiros produto da compilación
 ```
 
 ## Dependencias
