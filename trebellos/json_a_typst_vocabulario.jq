@@ -1,9 +1,9 @@
 # O que fai isto é xerar texto en formato Tyspt a partires do JSON, é dicir:
 #
-# { "termo": "...", "acepcions": [{"lingua": {"gl":{...}}}]}
+# {"termo": "...", "acepcions": [{"lingua": {"gl":{"Denominacion":"en galego"}}}]}
 # --->
 # #vocabulario(
-#     gl: "ab-",
+#     gl: "en galego",
 #     es: "en castelán",
 #     en: "en inglés"
 # )
@@ -16,8 +16,8 @@
   | .lingua
   |
 "#vocabulario(
-    gl: \(.gl.termo | @json),
-    es: \(if .es.termo != null then .es.termo | @json else "none" end),
-    en: \(if .en.termo != null then .en.termo | @json else "none" end)
+    gl: \(.gl.Denominacion | @json),
+    es: \(if .es.Denominacion != "" then .es.Denominacion | @json else "none" end),
+    en: \(if .en.Denominacion != "" then .en.Denominacion | @json else "none" end)
 )"
 )

@@ -30,17 +30,17 @@ def simplifica_letra:
 # Para unha ACEPCION concreta, devolvenos o símbolo, ou 'none' se non hai
 # Por exemplo: ["alpha"]
 def simbolo:
-    if .lingua.gl.simbolo != "" then "[\(.lingua.gl.simbolo)]" else "none" end
+    if .lingua.gl.Simbolo != "" then "[\(.lingua.gl.Simbolo)]" else "none" end
 ;
 
 # Para unha ACEPCION concreta, devolvenos unha lista de sinónimos, ou
 # 'none' se non hai.
 # Por exemplo: ("sinonimo_1", "sinónimo_2")
 def sinonimos:
-    if .lingua.gl.sinonimos != [] then
+    if .lingua.gl.Sinonimos != [] then
         # Colle unha lista de sinónimos, engade a cada elemento comiñas usando
         # 'map(...)', e logo xunta todos os elementos con join(", ")
-        "(\( .lingua.gl.sinonimos | map(. | @json) | join(", ") ),)"
+        "(\( .lingua.gl.Sinonimos | map(. | @json) | join(", ") ),)"
     else "none" end
 ;
 
@@ -62,7 +62,7 @@ def info_acepcions:
     | map(
         "
         (
-            definicion : [\(.lingua.gl.definicion)],
+            definicion : [\(.lingua.gl.Definicion)],
             simbolo    : \(simbolo),
             sinonimos  : \(sinonimos)
         ),"
