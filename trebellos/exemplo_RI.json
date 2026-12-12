@@ -1,73 +1,99 @@
 [
   {
-    "termo" : "TERMO UN",
+    "termo": "TERMO 1",
     "acepcions": [
       {
         "lingua": {
           "gl": {
-            "termo": "TERMO UN",
-            "definicion" : "Definicion 1 para o TERMO 1",
-            "clase": "substantivo",
-            "xenero": "feminino",
-            "numero": "singular",
-            "forma" : "principal",
-            "abreviacion": "",
-            "simbolo" : "",
-            "sinonimos": [ "aa", "bb" ],
-            "fontes" : []
-          },
-          "en": {
-            "termo": "TERM ONE",
-            "definicion" : "Definition for the 1st term",
-            "clase": "frase sustantiva",
-            "xenero": "feminino",
-            "numero": "singular",
-            "forma" : "principal",
-            "abreviacion": "",
-            "simbolo" : "",
-            "sinonimos": [],
-            "fontes" : ["merriam webster"]
+            "Denominacion"          : "TERMO 1",
+            "VarianteXeografica"    : "TERMO 1 con gheada",
+            "Definicion"            : "Definición do TERMO 1",
+            "Simbolo"               : "$alpha$",
+            "Sinonimos"             : ["sinónimo 1", "sinónimo 2"],
+            "Fontes"                : ["Wikipedia", "RAG"],
+            "Feminino"              : "TERMO 1 en feminino",
+            "Xenero"                : "m",
+            "Numero"                : "s",
+            "TipoDenominacion"      : "prin.",
+            "ValorNormativo"        : "PFRD",
+            "ClasePalabra"          : "fs",
+            "Rexistro"              : "t",
+            "TipoAbreviacion"       : "comp",
+            "CodLingua"             : "GL",
+            "AtributoTemporal"      : "obsoleto",
+            "AtributoPropiedade"    : "trademark",
+            "AtributoPlanificacion" : "RCMDA"
           },
           "es": {
-            "termo": "TERMO UNO",
-            "definicion" : "Definicion 1 para el termino 1",
-            "clase": "substantivo",
-            "xenero": "feminino",
-            "numero": "singular",
-            "forma" : "rexeitada",
-            "abreviacion": "",
-            "simbolo" : "",
-            "sinonimos": [ "un sinonimo" ],
-            "fontes" : ["rae"]
+            "Denominacion"          : "TERMO 1 en ESPAÑOL",
+            "VarianteXeografica"    : "TERMO 1 con seseo explosivo de Sevilla",
+            "Definicion"            : "",
+            "Simbolo"               : "",
+            "Sinonimos"             : [],
+            "Fontes"                : [],
+            "Feminino"              : "TERMO 1 en ESPAÑOL",
+            "Xenero"                : "m/f",
+            "Numero"                : "",
+            "TipoDenominacion"      : "",
+            "ValorNormativo"        : "",
+            "ClasePalabra"          : "",
+            "Rexistro"              : "",
+            "TipoAbreviacion"       : "",
+            "CodLingua"             : "",
+            "AtributoTemporal"      : "",
+            "AtributoPropiedade"    : "",
+            "AtributoPlanificacion" : ""
+          },
+          "en": {
+            "Denominacion"          : "TERMO 1 en INGLÉS",
+            "VarianteXeografica"    : "TERMO 1 con seseo explosivo de Sevilla",
+            "Definicion"            : "",
+            "Simbolo"               : "",
+            "Sinonimos"             : [],
+            "Fontes"                : [],
+            "Feminino"              : "TERMO 1 en feminino en INGLÉS",
+            "Xenero"                : "f",
+            "Numero"                : "",
+            "TipoDenominacion"      : "",
+            "ValorNormativo"        : "",
+            "ClasePalabra"          : "",
+            "Rexistro"              : "",
+            "TipoAbreviacion"       : "",
+            "CodLingua"             : "",
+            "AtributoTemporal"      : "",
+            "AtributoPropiedade"    : "",
+            "AtributoPlanificacion" : ""
           }
         },
-        "areas": [ "area 1", "area 2" ]
+        "areas": ["área temática 1 do TERMO 1"]
       }
     ],
-    "relacionadas" : [],
-    "ten_ecuacions" : false,
-    "ten_figuras" : false
+    "relacionadas": ["relacionada 1 do TERMO 1", "relacionada 2 do TERMO 1"],
+    "ten_ecuacions": false,
+    "ten_figuras": false
   },
   {
-    "termo" : "TERMO DOUS",
-    "acepcions" : [
+    "termo": "TERMO 2",
+    "acepcions": [
       {
-        "lingua" : {
-            "gl" : {"termo": "TERMO DOUS" , "definicion" : "Definicion 1 o termo 2"         , "clase": "substantivo" , "xenero": "feminino" , "numero": "singular" , "forma" : "rexeitada" , "abreviacion": "" , "simbolo" : "" , "sinonimos": [ "un sinonimo" ] , "fontes" : ["rae"]},
-            "en" : {"termo": "TERM TWO"   , "definicion" : "definition 1 for term 2"        , "clase": "substantivo" , "xenero": "feminino" , "numero": "singular" , "forma" : "rexeitada" , "abreviacion": "" , "simbolo" : "" , "sinonimos": [ "un sinonimo" ] , "fontes" : ["rae"]},
-            "es" : {"termo": "TERMO DOS"  , "definicion" : "Definicion 1 para el termino 1" , "clase": "substantivo" , "xenero": "feminino" , "numero": "singular" , "forma" : "rexeitada" , "abreviacion": "" , "simbolo" : "" , "sinonimos": [ "un sinonimo" ] , "fontes" : ["rae"]}
-        }
+        "lingua": {
+          "gl": { "Denominacion": "TERMO 2", "VarianteXeografica": "TERMO 2 con seseo", "Definicion": "Definición 1 do TERMO 2", "Simbolo": "", "Sinonimos": [], "Fontes": [], "Feminino": "", "Xenero": "", "Numero": "s", "TipoDenominacion": "", "ValorNormativo": "", "ClasePalabra": "", "Rexistro": "", "TipoAbreviacion": "", "CodLingua": "", "AtributoTemporal": "", "AtributoPropiedade": "", "AtributoPlanificacion": "" },
+          "es": { "Denominacion": "TERMO 2 en ESPAÑOL", "VarianteXeografica": "", "Definicion": "Definición 1 do TERMO 2", "Simbolo": "", "Sinonimos": [], "Fontes": [], "Feminino": "", "Xenero": "", "Numero": "s", "TipoDenominacion": "", "ValorNormativo": "", "ClasePalabra": "", "Rexistro": "", "TipoAbreviacion": "", "CodLingua": "", "AtributoTemporal": "", "AtributoPropiedade": "", "AtributoPlanificacion": "" },
+          "en": { "Denominacion": "TERMO 2 en INGLÉS", "VarianteXeografica": "", "Definicion": "", "Simbolo": "", "Sinonimos": [], "Fontes": [], "Feminino": "", "Xenero": "", "Numero": "s", "TipoDenominacion": "", "ValorNormativo": "", "ClasePalabra": "", "Rexistro": "", "TipoAbreviacion": "", "CodLingua": "", "AtributoTemporal": "", "AtributoPropiedade": "", "AtributoPlanificacion": "" }
+        },
+        "areas": ["área temática 1 do TERMO 2"]
       },
       {
-        "lingua" : {
-            "gl" : {"termo": "TERMO DOUS" , "definicion" : "Definicion 2 o termo 2"         , "clase": "substantivo" , "xenero": "feminino" , "numero": "singular" , "forma" : "rexeitada" , "abreviacion": "" , "simbolo" : "" , "sinonimos": [ "un sinonimo" ] , "fontes" : ["rae"]},
-            "en" : {"termo": "TERM TWO"   , "definicion" : "definition 2 for term 2"        , "clase": "substantivo" , "xenero": "feminino" , "numero": "singular" , "forma" : "rexeitada" , "abreviacion": "" , "simbolo" : "" , "sinonimos": [ "un sinonimo" ] , "fontes" : ["rae"]},
-            "es" : {"termo": "TERMO DOS"  , "definicion" : "Definicion 2 para el termino 1" , "clase": "substantivo" , "xenero": "feminino" , "numero": "singular" , "forma" : "rexeitada" , "abreviacion": "" , "simbolo" : "" , "sinonimos": [ "un sinonimo" ] , "fontes" : ["rae"]}
-        }
+        "lingua": {
+          "gl": { "Denominacion": "TERMO 2", "VarianteXeografica": "TERMO 2 con seseo", "Definicion": "Definición 2 do TERMO 2", "Simbolo": "", "Sinonimos": [], "Fontes": [], "Feminino": "", "Xenero": "", "Numero": "s", "TipoDenominacion": "", "ValorNormativo": "", "ClasePalabra": "", "Rexistro": "", "TipoAbreviacion": "", "CodLingua": "", "AtributoTemporal": "", "AtributoPropiedade": "", "AtributoPlanificacion": "" },
+          "es": { "Denominacion": "TERMO 2 en ESPAÑOL", "VarianteXeografica": "", "Definicion": "Definición 1 do TERMO 2", "Simbolo": "", "Sinonimos": [], "Fontes": [], "Feminino": "", "Xenero": "", "Numero": "s", "TipoDenominacion": "", "ValorNormativo": "", "ClasePalabra": "", "Rexistro": "", "TipoAbreviacion": "", "CodLingua": "", "AtributoTemporal": "", "AtributoPropiedade": "", "AtributoPlanificacion": "" },
+          "en": { "Denominacion": "TERMO 2 en INGLÉS", "VarianteXeografica": "", "Definicion": "", "Simbolo": "", "Sinonimos": [], "Fontes": [], "Feminino": "", "Xenero": "", "Numero": "s", "TipoDenominacion": "", "ValorNormativo": "", "ClasePalabra": "", "Rexistro": "", "TipoAbreviacion": "", "CodLingua": "", "AtributoTemporal": "", "AtributoPropiedade": "", "AtributoPlanificacion": "" }
+        },
+        "areas": ["área temática 1 do TERMO 2"]
       }
     ],
-    "relacionadas" : [],
-    "ten_ecuacions" : false,
-    "ten_figuras" : false
+    "relacionadas": ["relacionada 1", "relacionada 2"],
+    "ten_ecuacions": false,
+    "ten_figuras": false
   }
 ]
