@@ -5,61 +5,87 @@
     "info": {
       "type": "object",
       "required": [
-          "definicion",
-          "termo",
-          "sinonimos",
-          "simbolo"
+        "Denominacion",
+        "VarianteXeografica",
+        "Definicion",
+        "Simbolo",
+        "Sinonimos",
+        "Fontes",
+        "Feminino",
+        "Xenero",
+        "Numero",
+        "TipoDenominacion",
+        "ValorNormativo",
+        "ClasePalabra",
+        "Rexistro",
+        "TipoAbreviacion",
+        "CodLingua",
+        "AtributoTemporal",
+        "AtributoPropiedade",
+        "AtributoPlanificacion"
       ],
       "additionalProperties": false,
       "properties": {
-        "termo"       : { "type": "string" },
-        "definicion"  : { "type": "string", "pattern": "^.*$" },
-        "clase"       : { "enum": [ "substantivo", "adxectivo", "verbo", "frase sustantiva", "" ] },
-        "xenero"      : { "enum": [ "masculino", "feminino", "" ] },
-        "numero"      : { "enum": [ "singular", "plural", "" ] },
-        "forma"       : { "enum": [ "principal", "variante", "rexeitada", "" ] },
-        "abreviacion" : { "type": "string" },
-        "simbolo"     : { "type": "string" },
-        "sinonimos"   : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
-        "fontes"      : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } }
+        "Denominacion"          : { "type": "string" },
+        "VarianteXeografica"    : { "type": "string", "pattern": "^.*$" },
+        "Definicion"            : { "type": "string", "pattern": "^.*$" },
+        "Simbolo"               : { "type": "string" },
+        "Sinonimos"             : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
+        "Fontes"                : { "type": "array", "items": { "type": "string", "pattern": "^.+$" } },
+        "Feminino"              : { "type": "string", "pattern": "^.*$" },
+        "Xenero"                : { "enum": [ "", "m", "f", "m/f", "n" ] },
+        "Numero"                : { "enum": [ "", "s", "p" ] },
+        "TipoDenominacion"      : { "enum": [ "", "prin.", "var.", "sin." ] },
+        "ValorNormativo"        : { "enum": [ "", "PFRD", "ADMT", "RXTD" ] },
+        "ClasePalabra"          : { "enum": [ "", "s", "a", "av", "vi", "vt", "fpp", "fs", "l_la", "lav", "v", "vp", "ls", "la", "lv", "pref", "lpp", "ix", "clau" ] },
+        "Rexistro"              : { "enum": [ "", "t", "p", "v", "n", "e" ] },
+        "TipoAbreviacion"       : { "enum": [ "", "abrev", "sg", "comp", "acurt", "acr" ] },
+        "CodLingua"             : { "enum": [ "", "GL", "ES", "EN"]},
+        "AtributoTemporal"      : { "enum": [ "", "antigo","obsoleto"] },
+        "AtributoPropiedade"    : { "enum": [ "", "trademark"] },
+        "AtributoPlanificacion" : { "enum": [ "", "RCMDA", "PRPST", "NODEN", "RXTAD"]}
       }
     }
   },
   "type": "array",
   "uniqueItems": true,
+  "minItems": 1,
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required" : ["termo", "acepcions", "relacionadas", "ten_ecuacions", "ten_figuras"],
+    "required": [
+      "termo",
+      "acepcions",
+      "relacionadas",
+      "ten_ecuacions",
+      "ten_figuras"
+    ],
     "properties": {
-      "termo" : {
-        "type" : "string",
-        "pattern" : "^.+$"
-      },
+      "termo": { "type": "string", "pattern": "^.+$" },
       "acepcions": {
         "type": "array",
         "items": {
           "type": "object",
           "additionalProperties": false,
-          "required": [ "lingua" ],
+          "required": [ "lingua", "areas" ],
           "properties": {
+            "areas": { "type": "array", "items": { "type": "string" } },
             "lingua": {
               "type": "object",
-              "required": [ "gl" ],
+              "required": [ "gl", "en", "es" ],
               "additionalProperties": false,
               "properties": {
                 "gl": { "type": "object", "$ref": "#/$defs/info" },
                 "en": { "type": "object", "$ref": "#/$defs/info" },
                 "es": { "type": "object", "$ref": "#/$defs/info" }
               }
-            },
-            "areas": { "type": "array", "items": { "type": "string" } }
+            }
           }
         }
       },
       "relacionadas": { "type": "array", "items": { "type": "string" } },
-      "ten_ecuacions" : { "type": "boolean" },
-      "ten_figuras" : { "type": "boolean" }
+      "ten_ecuacions": { "type": "boolean" },
+      "ten_figuras": { "type": "boolean" }
     }
   }
 }
