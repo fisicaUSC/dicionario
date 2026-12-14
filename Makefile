@@ -35,6 +35,7 @@ OPCIONS_BORRADOR := \
 # Pode usarse 'make pdf METODO=watch' para aprobeitar a compilación continuada
 pdf: dicionario/xerados/pdf/dicionario.pdf
 dicionario/xerados/pdf/dicionario.pdf: $(DEPENDENCIAS_PDF)
+	@echo -e "\n\033[32mCompilando o PDF\033[0m"
 	$(shell mkdir -p dicionario/xerados/pdf)
 	typst $(METODO) $(OPCIONS_PDF) dicionario/dicionario.typ dicionario/xerados/pdf/dicionario.pdf
 
@@ -42,6 +43,7 @@ dicionario/xerados/pdf/dicionario.pdf: $(DEPENDENCIAS_PDF)
 # Xera os termos do dicionario en formato Typst, a partir do JSON
 termos: dicionario/xerados/typst/termos.typ
 dicionario/xerados/typst/termos.typ: RI.json trebellos/json_a_typst_termos.jq
+	@echo -e "\n\033[32mXerando os Termos\033[0m"
 	$(shell mkdir -p dicionario/xerados/typst)
 	jq -r -f trebellos/json_a_typst_termos.jq $< > dicionario/xerados/typst/termos.typ
 
@@ -49,6 +51,7 @@ dicionario/xerados/typst/termos.typ: RI.json trebellos/json_a_typst_termos.jq
 # Xera os contidos do vocabulario trilingüe en formato Typst, a partir do JSON
 vocabulario: dicionario/xerados/typst/vocabulario.typ
 dicionario/xerados/typst/vocabulario.typ: RI.json trebellos/json_a_typst_vocabulario.jq
+	@echo -e "\n\033[32mXerando o Vocabulario\033[0m"
 	$(shell mkdir -p dicionario/xerados/typst)
 	jq -r -f trebellos/json_a_typst_vocabulario.jq $< > dicionario/xerados/typst/vocabulario.typ
 
