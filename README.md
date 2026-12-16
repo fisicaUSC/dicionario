@@ -1,3 +1,12 @@
+> [!WARNING]
+> O proxecto inda está algo verde. O formato dos contidos (actualmente en JSON), o proceso de compilación, dependencias ou fluxo de traballo pode cambiar sen avisar.
+
+> [!NOTE]
+> Orixinalmente, os contidos eran ficheiros DOCX, e o paso `DOCX -> JSON` por degraza non é 100% correcto polo que precisa traballo manual. Actualmente estamos a realizar dito traballo, e os resultados en PDF ou noutro formato non son publicables.
+
+> [!NOTE]
+> Os contidos están en [RI.json](./RI.json), onde RI significa *Representación Intermedia*, xa que probablemente este non sexa o formato final onde gardar os contidos.
+
 # Dicionario de Física
 
 Os contidos deste proxectos están suxeitos á licencia [[`CC BY-NC-SA 4.0`](https://creativecommons.org/licenses/by-nc-sa/4.0/)], con respaldo da Universidade de Santiago de Compostela e no seu nome, o Servizo de Normalización Lingüística.
@@ -8,19 +17,26 @@ Para calquera dúbida sobre este código, contactar con _Deivis_ na Facultade de
 
 Neste repositorio gárdanse os contidos do **Dicionario de Física** en formato JSON, orixinalmente da Editorial Bahía, para súa reedición e distribución da información terminolóxica por outras fontes. Inclúese o código necesario para filtrar o contido orixinal en formato DOCX, os ficheiros de estilo e diversos trebellos para xerar un PDF novo e tamén unha previsualización dos contidos en formato HTML.
 
-> [!NOTE]
-> Orixinalmente, os contidos eran ficheiros DOCX, e o paso `DOCX -> JSON` por degraza non é 100% correcto polo que precisa traballo manual. Actualmente estamos a realizar dito traballo, e os resultados en PDF ou noutro formato non son publicables.
-
-> [!NOTE]
-> Os contidos están en [RI.json](./RI.json), onde RI significa *Representación Intermedia*, xa que probablemente este non sexa o formato final onde gardar os contidos.
+O fluxo de traballo _actual_ é o seguinte:
+1. **`[ 433 / 4373: 9.9%]`** Limpar os contidos en formato JSON manualmente
+2. **`[   0 / 4373: 0.0%]`** Engadir variantes en Español e Inglés, e outra información terminolóxica, traballo feito polo SNL. Para compartir os contidos con eles, usamos o formato YAML (véxase máis abaixo como xerar os contidos para o SNL)
+3. **`[   0 / 4373: 0.0%]`** Facer unha clasificación temática dos contidos. Por un lado, fai falla unha clasificación _da física_ e por outro, implementala nos contidos _termo a termo_.
 
 ## Dependencias
-- Para todo, [[Make](https://www.gnu.org/software/make/)]
-- Para diversas operacións (`json -> typst`, contar termos, etc.), [[jq](https://jqlang.org/manual/)]
-- Para validar os contidos en formato JSON, Python, usando [[uv](https://docs.astral.sh/uv/)]
-- Para compilar o dicionario, [[typst](https://github.com/typst/typst)]
+
+### Obrigado
+1. Para manexar o proceso de compilación, [[Make](https://www.gnu.org/software/make/)]
+2. Para filtrar os contidos en JSON, [[jq](https://jqlang.org/manual/)]
+3. Para compilar o dicionario, [[typst](https://github.com/typst/typst)]
+
+### Opcional
+1. Para validar os contidos en formato JSON, Python, usando [[uv](https://docs.astral.sh/uv/)]
+2. Para xerar unha versión en YAML dos contidos, [[yq](https://github.com/mikefarah/yq)]
+3. Para non perder a cordura ao comparar ficheiros de YAML, [[dyff](https://github.com/homeport/dyff)]
 
 ## Como compilar o proxecto
+
+### Xerar o dicionario
 
 Poden xerarse os contidos en formato Typst a partir do JSON
 ```bash
@@ -41,7 +57,19 @@ make pdf # usar METODO=watch para a compilación continuada
 ```
 o cal crea `dicionario/xerados/pdf/dicionario.pdf`. Crea automaticamente os termos e o vocabulario se non existe. O formato e estilo son temporais.
 
-Ademais, engádense varias regras algo útiles:
+### Xerar o contido en YAML para o SNL
+
+O formato JSON é excepcionalmente robusto pero é bastante complexo de ler e modificar. Acordouse compartir o contido co Servizo de Normalización en formato YAML, que eles poden transformar e logo usar nos seus fluxos de traballo orixinais. Inclúese unha regra de make para xerar o YAML de todos os termos dunha letra específica:
+
+```bash
+make snl LETRA=s
+```
+
+Isto xera `dicionario/xerados/yaml/s.yaml`, o cal se lle pode enviar directamente ao SNL.
+
+### Outras regras
+
+Engádense varias regras por comodidade
 ```bash
 make validar # valida o JSON co seu esquema
 make contar  # usa un filtro de JQ para contar os termos

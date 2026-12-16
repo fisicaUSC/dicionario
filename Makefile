@@ -1,6 +1,6 @@
 SHELL := bash
 
-.PHONY: filtrar contar termos borrador validar vocabulario
+.PHONY: filtrar contar termos borrador validar vocabulario snl
 .PRECIOUS: dicionario/xerados/html/dicionario.html
 
 METODO := compile
@@ -70,6 +70,21 @@ contar:
 # Valida o JSON usando o esquema
 validar:
 	uv run trebellos/validador_json.py RI.json
+
+
+# Unha regra para devolvernos un YAML dunha letra específica, para poder
+# mandarlle os contidos ao SNL. Por defecto, a letra escollida é a A, pero
+# podemos consultar outra con 'LETRA=x'.
+# :NOTA: si, é un lio mesturar 'jq' con 'yq', pero non vin alternativa
+ifeq ($(LETRA), )
+LETRA := a
+endif
+
+# :FACER: tal vez estaría ben facer isto para TODAS as letras, e devolver un ficheiro por cada unha
+snl:
+	@echo -e "\033[32mTermos da letra $(LETRA) en formato YAML en dicionario/xerados/yaml\033[0m"
+	$(shell mkdir -p dicionario/xerados/yaml)
+	jq --arg LETRA $(LETRA) -f trebellos/json_a_letra.jq RI.json | yq -Poy '.' > dicionario/xerados/yaml/$(LETRA).yaml
 
 
 # Filtrar os ficheiros XML orixinais e xerar un JSON (agora mesmo non se usa para nada)
