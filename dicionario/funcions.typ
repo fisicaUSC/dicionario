@@ -292,6 +292,8 @@
                 if s != none {[Símbolo: #s. ]}
                 // A definición
                 d
+                // As fontes. Fai a referencia, pero non a mostra.
+                if acepcion.fontes.len() > 0 [#acepcion.fontes.map(f => cite(label(f), form: none)).join()]
             }
         }
         // As palabras relacionadas

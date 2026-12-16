@@ -1,0 +1,13 @@
+dicfb:
+  type: book
+  title: Dicionario de Física
+  author:
+  - Ramón Vilalta López
+  - Juan José Guillín Fraga
+  - Antonio Varela Caamaño
+  date: 2005-05
+  edition: 1
+  language: gl-ES
+  publisher:
+    name: Baía Edicións
+    location: A Coruña

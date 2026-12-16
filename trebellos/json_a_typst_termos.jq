@@ -44,6 +44,12 @@ def sinonimos:
     else "none" end
 ;
 
+def fontes:
+    if .lingua.gl.Fontes != [] then
+        "(\( .lingua.gl.Fontes | map(. | @json) | join(", ") ),)"
+    else "none" end
+;
+
 # Para un TERMO concreto, xera a info das distintas acepcions.
 # Por exemplo:
 #
@@ -51,11 +57,13 @@ def sinonimos:
 #     definicion : [...],            | un por cada acepción
 #     simbolo    : none,             |
 #     sinonimos  : ( "...", "..." )  |
+#     fontes     : ( "...", "..." )  |
 # ),                                 |
 # (
 #     definicion : [...],
 #     simbolo    : none,
 #     sinonimos  : ( "...", "..." )
+#     fontes     : ( "...", "..." )
 # ),
 def info_acepcions:
     .acepcions
@@ -64,7 +72,8 @@ def info_acepcions:
         (
             definicion : [\(.lingua.gl.Definicion)],
             simbolo    : \(simbolo),
-            sinonimos  : \(sinonimos)
+            sinonimos  : \(sinonimos),
+            fontes     : \(fontes)
         ),"
     )
     | join("")
