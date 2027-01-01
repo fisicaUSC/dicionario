@@ -18,9 +18,9 @@ Para calquera dúbida sobre este código, contactar con _Deivis_ na Facultade de
 Neste repositorio gárdanse os contidos do **Dicionario de Física** en formato JSON, orixinalmente da Editorial Bahía, para súa reedición e distribución da información terminolóxica por outras fontes. Inclúese o código necesario para filtrar o contido orixinal en formato DOCX, os ficheiros de estilo e diversos trebellos para xerar un PDF novo e tamén unha previsualización dos contidos en formato HTML.
 
 O fluxo de traballo _actual_ é o seguinte:
-1. **`[ 433 / 4373: 9.9%]`** Limpar os contidos en formato JSON manualmente
-2. **`[   0 / 4373: 0.0%]`** Engadir variantes en Español e Inglés, e outra información terminolóxica, traballo feito polo SNL. Para compartir os contidos con eles, usamos o formato YAML (véxase máis abaixo como xerar os contidos para o SNL)
-3. **`[   0 / 4373: 0.0%]`** Facer unha clasificación temática dos contidos. Por un lado, fai falla unha clasificación _da física_ e por outro, implementala nos contidos _termo a termo_.
+1. **`[ 525 / 4374: 12.0%]`** Limpar os contidos en formato JSON manualmente
+2. **`[   0 / 4374:  0.0%]`** Engadir variantes en Español e Inglés, e outra información terminolóxica, traballo feito polo SNL. Para compartir os contidos con eles, usamos o formato YAML (véxase máis abaixo como xerar os contidos para o SNL)
+3. **`[   0 / 4374:  0.0%]`** Facer unha clasificación temática dos contidos. Por un lado, fai falla unha clasificación _da física_ e por outro, implementala nos contidos _termo a termo_.
 
 ## Dependencias
 
