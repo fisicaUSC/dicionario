@@ -3,5 +3,5 @@
 
 #bibliography(
     "/bibliografia.yaml",
-    style: "american-physics-society"
+    style: "nlm-citation-sequence"
 )
