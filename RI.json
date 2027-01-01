@@ -39696,75 +39696,77 @@
     ]
   },
   {
-    "termo" : "camiño óptico",
-    "relacionadas" : [
+    "termo": "camiño óptico",
+    "relacionadas": [
       "índice de refracción"
     ],
-    "ten_ecuacions" : true,
-    "ten_figuras" : false,
+    "ten_ecuacions": true,
+    "ten_figuras": false,
     "acepcions": [
       {
         "areas": [],
         "lingua": {
           "gl": {
-            "Denominacion"          : "camiño óptico",
-            "Definicion"            : "Concepto empregado en óptica que se define como o producto do camiño xeométrico que percorre un raio de luz $l$ polo índice de refracción, $n$, do medio no que se propaga, $L = n dot l$.",
-            "Simbolo"               : "$L$",
-            "Sinonimos"             : [],
-            "Fontes"                : ["dicfb"],
-            "Feminino"              : "",
-            "Xenero"                : "",
-            "Numero"                : "",
-            "TipoDenominacion"      : "",
-            "ValorNormativo"        : "",
-            "ClasePalabra"          : "",
-            "Rexistro"              : "",
-            "TipoAbreviacion"       : "",
-            "VarianteXeografica"    : "",
-            "CodLingua"             : "GL",
-            "AtributoTemporal"      : "",
-            "AtributoPropiedade"    : "",
-            "AtributoPlanificacion" : ""
+            "Denominacion": "camiño óptico",
+            "Definicion": "Concepto empregado en óptica que se define como o producto do camiño xeométrico que percorre un raio de luz $l$ polo índice de refracción, $n$, do medio no que se propaga, $L = n dot l$.",
+            "Simbolo": "$L$",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
           },
           "es": {
-            "Denominacion"          : "",
-            "Definicion"            : "",
-            "Simbolo"               : "",
-            "Sinonimos"             : [],
-            "Fontes"                : [],
-            "Feminino"              : "",
-            "Xenero"                : "",
-            "Numero"                : "",
-            "TipoDenominacion"      : "",
-            "ValorNormativo"        : "",
-            "ClasePalabra"          : "",
-            "Rexistro"              : "",
-            "TipoAbreviacion"       : "",
-            "VarianteXeografica"    : "",
-            "CodLingua"             : "",
-            "AtributoTemporal"      : "",
-            "AtributoPropiedade"    : "",
-            "AtributoPlanificacion" : ""
+            "Denominacion": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
           },
           "en": {
-            "Denominacion"          : "",
-            "Definicion"            : "",
-            "Simbolo"               : "",
-            "Sinonimos"             : [],
-            "Fontes"                : [],
-            "Feminino"              : "",
-            "Xenero"                : "",
-            "Numero"                : "",
-            "TipoDenominacion"      : "",
-            "ValorNormativo"        : "",
-            "ClasePalabra"          : "",
-            "Rexistro"              : "",
-            "TipoAbreviacion"       : "",
-            "VarianteXeografica"    : "",
-            "CodLingua"             : "",
-            "AtributoTemporal"      : "",
-            "AtributoPropiedade"    : "",
-            "AtributoPlanificacion" : ""
+            "Denominacion": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
           }
         }
       }
@@ -41726,7 +41728,6 @@
     "ten_figuras": false,
     "relacionadas": [
       "intensidade luminosa",
-      "intensidade",
       "intensidade enerxética"
     ],
     "acepcions": [
@@ -41736,8 +41737,8 @@
           "gl": {
             "Denominacion": "candela",
             "VarianteXeografica": "",
-            "Definicion": "Sb. cd. Unidade de intensidade luminosa no SI. Corresponde á intensidade luminosa que, nunha dirección dada, presenta unha fonte que emite unha radiación monocromática de frecuencia 540·1012 Hz e cunha intensidade enerxética na devandita dirección de 1/683 watt/estereorradián.",
-            "Simbolo": "",
+            "Definicion": "Unidade de intensidade luminosa no SI. Corresponde á intensidade luminosa que, nunha dirección dada, presenta unha fonte que emite unha radiación monocromática de frecuencia 540·10¹² Hz e cunha intensidade enerxética na devandita dirección de 1/683 watt/estereorradián.",
+            "Simbolo": "cd",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -41878,10 +41879,7 @@
     "termo": "cantidade de movemento",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [
-      "Momento lineal",
-      "Momento"
-    ],
+    "relacionadas": [],
     "acepcions": [
       {
         "areas": [],
@@ -41889,9 +41887,11 @@
           "gl": {
             "Denominacion": "cantidade de movemento",
             "VarianteXeografica": "",
-            "Definicion": "Momento lineal.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "momento lineal"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -42034,7 +42034,7 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "efecto",
+      "atractor",
       "efecto bolboreta"
     ],
     "acepcions": [
@@ -42044,7 +42044,7 @@
           "gl": {
             "Denominacion": "caos",
             "VarianteXeografica": "",
-            "Definicion": "Característica dun sistema que posúe un comportamento impredictible e aparentemente aleatorio. Un caso de especial importancia é o chamado efecto bolboreta, que se dá en sistemas moi sensibles ás condicións iniciais. A principal característica destes sistemas é que veñen descritos por ecuacións non lineais dependentes de varias variables, incluído o tempo, resultando que mínimas variacións nas condicións iniciais poden supoñer grandes cambios nos estados futuros do sistema. Inicialmente, o efecto bolboreta foi introducido para describir certo grao de impredictibilidade en meteoroloxía, pero actualmente emprégase o modelo en diversos campos da física como o estudio de fluxos turbulentos no seo de fluídos, movemento planetario, oscilacións forzadas en péndulos e outros sistemas ou reaccións oscilantes en química. V. atractor.",
+            "Definicion": "Característica dun sistema que posúe un comportamento impredictible e aparentemente aleatorio. Un caso de especial importancia é o chamado efecto bolboreta, que se dá en sistemas moi sensibles ás condicións iniciais. A principal característica destes sistemas é que veñen descritos por ecuacións non lineais dependentes de varias variables, incluído o tempo, resultando que mínimas variacións nas condicións iniciais poden supoñer grandes cambios nos estados futuros do sistema. Inicialmente, o efecto bolboreta foi introducido para describir certo grao de impredictibilidade en meteoroloxía, pero actualmente emprégase o modelo en diversos campos da física como o estudio de fluxos turbulentos no seo de fluídos, movemento planetario, oscilacións forzadas en péndulos e outros sistemas ou reaccións oscilantes en química.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -42108,13 +42108,90 @@
     ]
   },
   {
+    "termo": "capa fronteira",
+    "relacionadas": [],
+    "ten_ecuacions": false,
+    "ten_figuras": false,
+    "acepcions": [
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "capa fronteira",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [
+              "capa límite"
+            ],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      }
+    ]
+  },
+  {
     "termo": "capa límite",
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "laminar",
+      "fluxo laminar",
       "arrastre",
-      "turbulento"
+      "fluxo turbulento"
     ],
     "acepcions": [
       {
@@ -42188,17 +42265,16 @@
   },
   {
     "termo": "capacidade",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "Capacidade",
-      "Capacidade calorífica",
+      "capacidade calorífica",
       "acumulador",
-      "C =Q/V",
-      "pila",
+      "pila galvánica",
       "permitividade",
-      "faradios",
-      "condensadores"
+      "faradio",
+      "condensador",
+      "capacidade mutua"
     ],
     "acepcions": [
       {
@@ -42274,8 +42350,8 @@
           "gl": {
             "Denominacion": "capacidade",
             "VarianteXeografica": "",
-            "Definicion": "Sb. C. Propiedade dun conductor, conxunto de conductores ou de condensadores que mide a súa disposición para almacenar carga eléctrica. Para un conductor illado defínese como a relación entre a súa carga e o seu potencial, C =Q/V. Para un condensador vén dada polo cociente entre a carga dunha das armaduras e a diferencia de potencial entre as armaduras, (V. capacidade mutua). En calquera caso, depende do material e da xeometría do sistema considerado, así para o caso dun condensador plano vén dada porsendoa permitividade eléctrica do dieléctrico empregado no condensador, S a superficie de solapamento entre as dúas láminas conductoras e d a distancia entre as mesmas. No SI mídese en faradios.",
-            "Simbolo": "",
+            "Definicion": "Propiedade dun conductor, conxunto de conductores ou de condensadores que mide a súa disposición para almacenar carga eléctrica. Para un conductor illado defínese como a relación entre a súa carga e o seu potencial, $C=Q\\/V$. Para un condensador vén dada polo cociente entre a carga dunha das armaduras e a diferencia de potencial entre as armaduras, $C=Q\\/(Delta V)$. En calquera caso, depende do material e da xeometría do sistema considerado, así para o caso dun condensador plano vén dada por $C=epsilon S\\/d$ sendo $epsilon$ a permitividade eléctrica do dieléctrico empregado no condensador, $S$ a superficie de solapamento entre as dúas láminas conductoras e $d$ a distancia entre as mesmas. No SI mídese en faradios.",
+            "Simbolo": "$C$",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -42341,9 +42417,11 @@
           "gl": {
             "Denominacion": "capacidade",
             "VarianteXeografica": "",
-            "Definicion": "Capacidade calorífica.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "capacidade calorífica"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -42408,7 +42486,9 @@
     "termo": "capacidade calorífica específica",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "calor específica"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -42416,7 +42496,7 @@
           "gl": {
             "Denominacion": "capacidade calorífica específica",
             "VarianteXeografica": "",
-            "Definicion": "V. calor específica.",
+            "Definicion": "",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -42481,10 +42561,12 @@
   },
   {
     "termo": "capacidade calorífica",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "calórico"
+      "calórico",
+      "calor específica",
+      "calor molar"
     ],
     "acepcions": [
       {
@@ -42493,88 +42575,8 @@
           "gl": {
             "Denominacion": "capacidade calorífica",
             "VarianteXeografica": "",
-            "Definicion": "Sb. C. Cantidade de calor que se precisa para elevar un grao centígrado a temperatura dun corpo. De xeito máis preciso fálase de capacidade calorífica verdadeira como o valor límite da calor cando o intervalo de temperatura considerado tende a cero. No SI mídese en J/K, aínda que é moi habitual expresala tamén en cal/ºC. Estes nomes, que teñen a súa orixe na teoría do calórico, non son nada afortunados porque poden conducir ao erro de pensar que a calor é propia do corpo e pode ser almacenada nel. Normalmente, en función da variable que se manteña constante no proceso, defínense a capacidade calorífica a volume constante e a presión constante, respectivamente, comoe.V. calor específica; calor molar.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      }
-    ]
-  },
-  {
-    "termo": "capacidade",
-    "ten_ecuacions": false,
-    "ten_figuras": false,
-    "relacionadas": [
-      "C =Q/V",
-      "permitividade",
-      "faradios",
-      "condensadores"
-    ],
-    "acepcions": [
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "capacidade",
-            "VarianteXeografica": "",
-            "Definicion": "Sb. C. Propiedade dun conductor, conxunto de conductores ou de condensadores que mide a súa disposición para almacenar carga eléctrica. Para un conductor illado defínese como a relación entre a súa carga e o seu potencial, C =Q/V. Para un condensador vén dada polo cociente entre a carga dunha das armaduras e a diferencia de potencial entre as armaduras, (V. capacidade mutua). En calquera caso, depende do material e da xeometría do sistema considerado, así para o caso dun condensador plano vén dada porsendoa permitividade eléctrica do dieléctrico empregado no condensador, S a superficie de solapamento entre as dúas láminas conductoras e d a distancia entre as mesmas. No SI mídese en faradios.",
-            "Simbolo": "",
+            "Definicion": "Cantidade de calor que se precisa para elevar un grao centígrado a temperatura dun corpo $C=Q\\/Delta T$. De xeito máis preciso fálase de capacidade calorífica verdadeira como o valor límite da calor cando o intervalo de temperatura considerado tende a cero. No SI mídese en J/K, aínda que é moi habitual expresala tamén en cal/ºC. Estes nomes, que teñen a súa orixe na teoría do calórico, non son nada afortunados porque poden conducir ao erro de pensar que a calor é propia do corpo e pode ser almacenada nel. Normalmente, en función da variable que se manteña constante no proceso, defínense a capacidade calorífica a volume constante e a presión constante, respectivamente, como $ C_p = ((delta Q)/(partial T))_p ; quad C_v = ((delta Q)/(partial T))_v. $",
+            "Simbolo": "$C$",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -42638,11 +42640,11 @@
   },
   {
     "termo": "capacidade mutua",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
       "condensador",
-      "Capacidade",
+      "capacidade",
       "ddp"
     ],
     "acepcions": [
@@ -42652,7 +42654,7 @@
           "gl": {
             "Denominacion": "capacidade mutua",
             "VarianteXeografica": "",
-            "Definicion": "Capacidade que posúen dous conductores eléctricos que se atopan moi próximos. En cada un deles resulta maior que se estivese illado, e o incremento explícase pola influencia electrostática entre as cargas dos conductores. Nun sistema de dous conductores próximos con cargas Q de igual valor pero de signos opostos, establécese unha ddp (), sendo a capacidade mutua a dada pola ecuaciónAs armaduras dun condensador son un exemplo de capacidade mutua.",
+            "Definicion": "Capacidade que posúen dous conductores eléctricos que se atopan moi próximos. En cada un deles resulta maior que se estivese illado, e o incremento explícase pola influencia electrostática entre as cargas dos conductores. Nun sistema de dous conductores próximos con cargas $Q$ de igual valor pero de signos opostos, establécese unha ddp ($Delta V$), sendo a capacidade mutua a dada pola ecuación $ C = Q/(Delta V) $ As armaduras dun condensador son un exemplo de capacidade mutua.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -42717,10 +42719,9 @@
   },
   {
     "termo": "capacitancia",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "f=0 Hz",
       "condensador",
       "reactancia capacitiva",
       "corrente continua",
@@ -42735,8 +42736,8 @@
           "gl": {
             "Denominacion": "capacitancia",
             "VarianteXeografica": "",
-            "Definicion": "Sb. XC. Función que representa a resistencia, ao paso dunha corrente eléctrica, que ofrece un circuíto debido á presencia no mesmo dun condensador ou á propia capacidade do conductor que o forma. Para un circuíto cunha capacidade C, atravesado por unha corrente de frecuencia f, o seu valor vén dado por  ou , o que indica que esa resistencia diminúe coa frecuencia da corrente, resultando máxima para o caso particular dunha corrente continua (f=0 Hz). Recibe tamén o nome de reactancia capacitiva.",
-            "Simbolo": "",
+            "Definicion": "Función que representa a resistencia, ao paso dunha corrente eléctrica, que ofrece un circuíto debido á presencia no mesmo dun condensador ou á propia capacidade do conductor que o forma. Para un circuíto cunha capacidade $C$, atravesado por unha corrente de frecuencia $f$, o seu valor vén dado por $1\\/(2 pi f C)$ ou $1\\/(C omega)$, o que indica que esa resistencia diminúe coa frecuencia da corrente, resultando máxima para o caso particular dunha corrente continua ($f=0$ Hz). Recibe tamén o nome de reactancia capacitiva.",
+            "Simbolo": "$X_C$",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -42869,9 +42870,7 @@
     "termo": "capacitor",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [
-      "Condensador"
-    ],
+    "relacionadas": [],
     "acepcions": [
       {
         "areas": [],
@@ -42879,9 +42878,11 @@
           "gl": {
             "Denominacion": "capacitor",
             "VarianteXeografica": "",
-            "Definicion": "Condensador.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "condensador"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -42944,13 +42945,15 @@
   },
   {
     "termo": "capilaridade",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
       "tensión superficial",
-      "tensión",
-      "lei de Jurin",
-      "menisco"
+      "Jurin, lei de",
+      "menisco",
+      "ángulo de contacto",
+      "Washburn, ecuación de",
+      "Laplace-Young, lei de"
     ],
     "acepcions": [
       {
@@ -42959,159 +42962,7 @@
           "gl": {
             "Denominacion": "capilaridade",
             "VarianteXeografica": "",
-            "Definicion": "Fenómeno de ascenso ou descenso dun líquido polo interior dun tubo de pequeno diámetro. Está causado pola reacción á tensión superficial que actúa tanxencialmente ao menisco que se orixina na superficie libre do líquido. Esta forza de reacción pódese descompoñer nunha compoñente perpendicular á parede, anulada pola reacción desta, e outra na propia dirección da parede. Se o líquido “molla”a parede, esta compoñente apunta cara a  arriba e provoca un ascenso capilar. Se pola contra o líquido”non molla” a parede apunta cara a abaixo e provoca un descenso capilar (V. ángulo de contacto). A lei de Jurin establece que ese ascenso ou descenso capilar é directamente proporcional ao coseno do ángulo de contacto c e á tensión superficial , e inversamente proporcional ao radio do tubo r, e a densidade do líquido , mediante a ecuación. V. Washburn, ecuación de; Laplace-Young, lei de.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      }
-    ]
-  },
-  {
-    "termo": "captura electrónica",
-    "ten_ecuacions": false,
-    "ten_figuras": false,
-    "relacionadas": [
-      "número",
-      "anión",
-      "desintegración",
-      "Transmutación",
-      "número másico",
-      "raios",
-      "número atómico",
-      "captura K",
-      "raios X"
-    ],
-    "acepcions": [
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "captura electrónica",
-            "VarianteXeografica": "",
-            "Definicion": "Formación dun ión negativo (anión) cando un átomo, ou molécula, captura un electrón libre ou doutro sistema.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      },
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "captura electrónica",
-            "VarianteXeografica": "",
-            "Definicion": "Transmutación espontánea dun núcleo atómico por captura dun electrón dunha órbita interna da codia electrónica do propio átomo. Esta transformación prodúcese conservando o número másico e diminuíndo nunha unidade o número atómico (como na desintegración ), e vai acompañada dunha emisión de raios X. Como o electrón capturado soe proceder da capa K da codia, tamén recibe o nome de captura K.",
+            "Definicion": "Fenómeno de ascenso ou descenso dun líquido polo interior dun tubo de pequeno diámetro. Está causado pola reacción á tensión superficial que actúa tanxencialmente ao menisco que se orixina na superficie libre do líquido. Esta forza de reacción pódese descompoñer nunha compoñente perpendicular á parede, anulada pola reacción desta, e outra na propia dirección da parede. Se o líquido «molla» a parede, esta compoñente apunta cara a  arriba e provoca un ascenso capilar. Se pola contra o líquido «non molla» a parede apunta cara a abaixo e provoca un descenso capilar. A lei de Jurin establece que ese ascenso ou descenso capilar é directamente proporcional ao coseno do ángulo de contacto $theta_c$ e á tensión superficial $sigma$, e inversamente proporcional ao radio do tubo $r$, e a densidade do líquido $rho$, mediante a ecuación h = (2 sigma cos(theta_c))/(r rho gamma).",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -43250,13 +43101,160 @@
     ]
   },
   {
+    "termo": "captura electrónica",
+    "ten_ecuacions": true,
+    "ten_figuras": false,
+    "relacionadas": [
+      "anión",
+      "desintegración beta",
+      "transmutación",
+      "número másico",
+      "número atómico",
+      "captura K",
+      "raios X"
+    ],
+    "acepcions": [
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "captura electrónica",
+            "VarianteXeografica": "",
+            "Definicion": "Formación dun ión negativo (anión) cando un átomo, ou molécula, captura un electrón libre ou doutro sistema.",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "EN",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "ES",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      },
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "captura electrónica",
+            "VarianteXeografica": "",
+            "Definicion": "Transmutación espontánea dun núcleo atómico por captura dun electrón dunha órbita interna da codia electrónica do propio átomo. Esta transformación prodúcese conservando o número másico e diminuíndo nunha unidade o número atómico (como na desintegración $beta^+$), e vai acompañada dunha emisión de raios X. Como o electrón capturado soe proceder da capa K da codia, tamén recibe o nome de captura K.",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "EN",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "ES",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      }
+    ]
+  },
+  {
     "termo": "captura K",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [
-      "Captura",
-      "Captura electrónica"
-    ],
+    "relacionadas": [],
     "acepcions": [
       {
         "areas": [],
@@ -43264,9 +43262,11 @@
           "gl": {
             "Denominacion": "captura K",
             "VarianteXeografica": "",
-            "Definicion": "Captura electrónica.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "captura electrónica"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -43332,7 +43332,7 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Transmutación"
+      "transmutación"
     ],
     "acepcions": [
       {
@@ -43415,7 +43415,6 @@
       "volume",
       "ton",
       "intensidade sonora",
-      "intensidade",
       "sonoridade",
       "densidade",
       "duración"
@@ -43495,10 +43494,8 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "segundo",
-      "sistema termodinámico",
-      "segundo principio da termodinámica",
-      "sistema"
+      "sistema",
+      "segundo principio da termodinámica"
     ],
     "acepcions": [
       {
@@ -43572,22 +43569,16 @@
   },
   {
     "termo": "carbono",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "química do carbono",
-      "número",
       "dispersión",
       "número atómico",
-      "formas alotrópicas",
-      "vida",
+      "forma alotrópica",
       "refracción",
-      "química orgánica",
       "vida media",
       "isótopos",
-      "formas",
-      "Elemento",
-      "Elemento químico"
+      "elemento químico"
     ],
     "acepcions": [
       {
@@ -43596,7 +43587,7 @@
           "gl": {
             "Denominacion": "carbono",
             "VarianteXeografica": "",
-            "Definicion": "Sb. C. Elemento químico de número atómico 6, coñecido dende a antigüidade. Pese a non ser dos máis abundantes (0,025 %) da codia terrestre, é o elemento do que se coñecen máis compostos, particularmente constituíntes dos seres vivos, e o seu estudio dá lugar á chamada química orgánica (ou química do carbono) e á bioquímica. Presenta dous isótopos estables: C-12 (98,89 %) e C-13 (1,11 %), coñecéndose ata 13 isótopos radioactivos, dos cales o C-14, cunha vida media de 5730 anos, é o máis estable. Coñécense tres formas alotrópicas: diamante, grafito e carbono amorfo. O diamante é a sustancia natural máis dura que se coñece é ten un brillo e escintileo característico debido á refracción e á dispersión da luz, sendo unha variedade do carbono na que este presenta coordinación catro, tetraédrica, sp3, cristalizando no sistema cúbico e, ocasionalmente, no hexagonal. O grafito é de cor negra e por ser moi brando, presenta un tacto lustroso, sendo a variedade que presenta coordinación tres, con orbitais híbridos do tipo sp2. No 1985 preparouse unha forma estable de carbono chamada buckminsterfullereno (C60) que ten unha molécula de forma de balón de fútbol. MA. 12,010 7 u; Pf. 3550 ºC (diamante); Pf. 3527 (grafito); 800 (C60, sublima). Peb. 4827 (grafito, sublima);  2265 kgm-3(grafito); 3513 kgm-3(diamante).",
+            "Definicion": "Elemento químico de número atómico 6, coñecido dende a antigüidade. Pese a non ser dos máis abundantes (0.025 %) da codia terrestre, é o elemento do que se coñecen máis compostos, particularmente constituíntes dos seres vivos, e o seu estudio dá lugar á chamada química orgánica (ou química do carbono) e á bioquímica. Presenta dous isótopos estables: C-12 (98.89 %) e C-13 (1.11 %), coñecéndose ata 13 isótopos radioactivos, dos cales o C-14, cunha vida media de 5730 anos, é o máis estable. Coñécense tres formas alotrópicas: diamante, grafito e carbono amorfo. O diamante é a sustancia natural máis dura que se coñece é ten un brillo e escintileo característico debido á refracción e á dispersión da luz, sendo unha variedade do carbono na que este presenta coordinación catro, tetraédrica, $s p^3$, cristalizando no sistema cúbico e, ocasionalmente, no hexagonal. O grafito é de cor negra e por ser moi brando, presenta un tacto lustroso, sendo a variedade que presenta coordinación tres, con orbitais híbridos do tipo $s p^2$. No 1985 preparouse unha forma estable de carbono chamada buckminsterfullereno (C₆₀) que ten unha molécula de forma de balón de fútbol. MA. 12,010 7 u; Pf. 3550 ºC (diamante); Pf. 3527 (grafito); 800 (C₆₀, sublima). Peb. 4827 (grafito, sublima); $rho$ 2265 kg·m⁻³(grafito); $rho$ 3513 kg·m⁻³(diamante).",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -362985,7 +362976,7 @@
     ]
   },
   {
-    "termo": "W",
+    "termo": "Washburn, ecuación de",
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
@@ -362998,9 +362989,9 @@
         "areas": [],
         "lingua": {
           "gl": {
-            "Denominacion": "W",
+            "Denominacion": "Washburn, ecuacion de",
             "VarianteXeografica": "",
-            "Definicion": "Washburn, ecuación de Ecuación obtida por E.W. Washburn, que relaciona a distancia, d, que un líquido de viscosidadee tensión superficial, introducido nun tubo cilíndrico de radio R, poderá ascender por capilaridade nun tempo t. Pódese escribir como. V. Laplace-Young, lei de.",
+            "Definicion": "Ecuación obtida por E.W. Washburn, que relaciona a distancia, d, que un líquido de viscosidadee tensión superficial, introducido nun tubo cilíndrico de radio R, poderá ascender por capilaridade nun tempo t. Pódese escribir como. V. Laplace-Young, lei de.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [

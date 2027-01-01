@@ -15,6 +15,8 @@ Termos concretos:
 - 'fusión' non está (sublimación/ebulición)
 - 'probabilismo' non está
 - 'interacción gravitatoria' non está
+- 'sistema termodinámico' non está
+- 'química orgánica/analítica/etc.' non están
 
 Notas xerais:
 - Hai termos que están no dicionario real e non nos DOCX
